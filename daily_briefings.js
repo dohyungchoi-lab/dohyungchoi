@@ -20,6 +20,26 @@ window.DAILY_BRIEFINGS = [
     "html_path": "assets/briefings/market-report/2026-11-29.html"
   },
   {
+    "id": "frontier-tech-2026-11-29",
+    "stream": "frontier-tech",
+    "stream_label_kr": "빅테크 & 4대 미래기술 (유튜버 10인)",
+    "stream_label_en": "Big Tech & 4 Frontier Techs (Top 10 Creators)",
+    "stream_full_kr": "글로벌 빅테크 & 4대 미래기술 데일리 브리핑 (한·미 Top 10 테크 유튜버 인사이트 에디션)",
+    "stream_full_en": "Global Big Tech & 4 Frontier Technologies Daily Briefing (US/KR Top 10 Creators Edition)",
+    "date": "2026-11-29",
+    "title": "🔭 [글로벌 테크 × 한·미 유튜버 10인 인사이트] 빅테크·반도체 & 4대 미래기술 데일리 브리핑",
+    "summary": "미 연준(Fed)이 11월 금융안정보고서 에서 빅테크 7곳의 데이터센터 미개시 리스($1T+)·지급보증($2T+) 등 총 $3조+ 장부외 부채 를 경고하며 월가 논쟁이 가열됐습니다. 한편 메모리에서는 화웨이가 ISSCC 2027 4096-DQ 하이브리드 본딩 HBM 으로 도발하자 삼성(황상준 메모리사업부장·HBM4E 17Gb/s)과 SK하이닉스가 정면 응수에 나섰고, 로보틱스에서는 삼성전자의 CES 2027 40모터 손 휴머노이드 공개 추진이 부각됐습니다. 나스닥 상장 직후인 앤트로픽(ANT)이 ...",
+    "tags": [
+      "NVDA",
+      "GOOGL",
+      "MSFT",
+      "AMZN",
+      "AAPL",
+      "META"
+    ],
+    "html_path": "assets/briefings/frontier-tech/2026-11-29.html"
+  },
+  {
     "id": "market-report-2026-11-28",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
