@@ -1,5 +1,25 @@
 window.DAILY_BRIEFINGS = [
   {
+    "id": "market-report-2026-11-29",
+    "stream": "market-report",
+    "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
+    "stream_label_en": "Global Tech & Superinvestor Pulse",
+    "stream_full_kr": "글로벌 테크 & 슈퍼인베스터 데일리 동향 리포트",
+    "stream_full_en": "Global Tech & Superinvestor Daily Trend Report",
+    "date": "2026-11-29",
+    "title": "글로벌 빅테크 & 슈퍼인베스터 데일리 마켓 리포트",
+    "summary": "블프 온라인 소비 $131억 역대 신기록 · 오늘(11/29) OPEC+ 회의 개막 | OpenAI-Apple 역소송 격화 · Gemini 4 · PLTR $3억 서명 · 12월 슈퍼위크 프리뷰 블랙프라이데이 온라인 소비 '역대 최고($131억)' & 오늘(11/29) OPEC+ 에너지 분수령: 11/28 확정된 Adobe 미국 블프 온라인 지출은 $131억(+11.1% YoY) 으로 전망치($129억)를 상회했고 AI 유입 트래픽이 2배로 급증하며 사이버먼데이(11/30) 기대감을 높였습니다. ...",
+    "tags": [
+      "PLTR",
+      "AAPL",
+      "GOOGL",
+      "MSFT",
+      "NVDA",
+      "META"
+    ],
+    "html_path": "assets/briefings/market-report/2026-11-29.html"
+  },
+  {
     "id": "market-report-2026-11-28",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
