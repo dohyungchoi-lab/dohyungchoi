@@ -40,6 +40,26 @@ window.DAILY_BRIEFINGS = [
     "html_path": "assets/briefings/frontier-tech/2026-11-30.html"
   },
   {
+    "id": "buffett-alpha-2026-11-30",
+    "stream": "buffett-alpha",
+    "stream_label_kr": "S&P 500 버핏 알파 스캐너",
+    "stream_label_en": "S&P 500 Buffett Alpha Scanner",
+    "stream_full_kr": "S&P 500 워런 버핏 알파 & 신규 종목 발굴 스캐너",
+    "stream_full_en": "S&P 500 Warren Buffett Alpha & Stock Discovery Scanner",
+    "date": "2026-11-30",
+    "title": "[S&P 500 Buffett Alpha] 워런 버핏형 해자·자사주소각·수주폭발 종목 발굴 리포트",
+    "summary": "[Track 1: 버핏 해자·자사주 소각] 페어 아이작(FICO, -61.88% 낙폭·ROIC 83.45%) & 어도비(ADBE, FCF Yield 11.59%·$24.55B 소각 여력) 안전마진 부각: FICO 는 FY26 10-K 에서 Scores 매출 +41%·OCF $1.07B와 $2.0B 자사주 프로그램($1.5B ASR 포함)을 입증했으나 FHFA의 VantageScore 4.0 동등 허용 이슈로 고점 대비 -61.88%(PER 19.52배, 주식수 -7.62%)까지 압축됐습니다. AD...",
+    "tags": [
+      "FICO",
+      "AVGO",
+      "CAT",
+      "NVDA",
+      "PLTR",
+      "BKNG"
+    ],
+    "html_path": "assets/briefings/buffett-alpha/2026-11-30.html"
+  },
+  {
     "id": "market-report-2026-11-29",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
