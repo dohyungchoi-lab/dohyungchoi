@@ -1,5 +1,25 @@
 window.DAILY_BRIEFINGS = [
   {
+    "id": "market-report-2026-11-30",
+    "stream": "market-report",
+    "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
+    "stream_label_en": "Global Tech & Superinvestor Pulse",
+    "stream_full_kr": "글로벌 테크 & 슈퍼인베스터 데일리 동향 리포트",
+    "stream_full_en": "Global Tech & Superinvestor Daily Trend Report",
+    "date": "2026-11-30",
+    "title": "글로벌 빅테크 & 슈퍼인베스터 데일리 마켓 리포트",
+    "summary": "OPEC+ Q1'27 감산 롤오버(베이스라인 6월 연기) · 사이버먼데이 $151억 전망 · 중국 증거금률 80% 인하 발효 | Gemini 4 Carbon 요금 전환 · OpenAI-Apple 역소송 OPEC+ 'Q1 감산 연장·베이스라인 6월 연기' 타협 & 중국 증거금률 인하·사이버먼데이 유동성 훈풍: 어제(11/29) OPEC+ 회의는 이라크의 쿼터 반발을 봉합하고자 Q1'27 기존 감산 연장에는 합의하되 2027년 생산능력 재산정은 내년 6월 6일로 미뤘고, 유가는 Brent $94~$9...",
+    "tags": [
+      "NVDA",
+      "MSFT",
+      "AAPL",
+      "GOOGL",
+      "PLTR",
+      "META"
+    ],
+    "html_path": "assets/briefings/market-report/2026-11-30.html"
+  },
+  {
     "id": "market-report-2026-11-29",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
@@ -38,6 +58,26 @@ window.DAILY_BRIEFINGS = [
       "META"
     ],
     "html_path": "assets/briefings/frontier-tech/2026-11-29.html"
+  },
+  {
+    "id": "buffett-alpha-2026-11-29",
+    "stream": "buffett-alpha",
+    "stream_label_kr": "S&P 500 버핏 알파 스캐너",
+    "stream_label_en": "S&P 500 Buffett Alpha Scanner",
+    "stream_full_kr": "S&P 500 워런 버핏 알파 & 신규 종목 발굴 스캐너",
+    "stream_full_en": "S&P 500 Warren Buffett Alpha & Stock Discovery Scanner",
+    "date": "2026-11-29",
+    "title": "[S&P 500 Buffett Alpha] 워런 버핏형 해자·자사주소각·수주폭발 종목 발굴 리포트",
+    "summary": "[Track 1: 버핏 해자·자사주 소각] 도미노피자(DPZ) Track 1 종합 1위(ROIC 146.3%) & GE 버노바(GEV) RPO $196.7B·CEO $3.23M 401(k) 매수 포착: 버크셔 해서웨이 포트폴리오 편입주인 DPZ (-19.0%, 소각 -3.15%, PER 19.7배)가 Q3 10-Q 에서 미국(+2.1%)·해외(+4.3%) 동일매장 성장과 $1.15B 잔여 자사주 여력을 확인하며 1위에 올랐고, 3위 GEV (-38.5%, ROIC 90.9%, FCF Yield 8...",
+    "tags": [
+      "MU",
+      "VRT",
+      "CAT",
+      "PLTR",
+      "FICO",
+      "BKNG"
+    ],
+    "html_path": "assets/briefings/buffett-alpha/2026-11-29.html"
   },
   {
     "id": "market-report-2026-11-28",
