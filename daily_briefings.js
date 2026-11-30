@@ -20,6 +20,26 @@ window.DAILY_BRIEFINGS = [
     "html_path": "assets/briefings/market-report/2026-11-30.html"
   },
   {
+    "id": "frontier-tech-2026-11-30",
+    "stream": "frontier-tech",
+    "stream_label_kr": "빅테크 & 4대 미래기술 (유튜버 10인)",
+    "stream_label_en": "Big Tech & 4 Frontier Techs (Top 10 Creators)",
+    "stream_full_kr": "글로벌 빅테크 & 4대 미래기술 데일리 브리핑 (한·미 Top 10 테크 유튜버 인사이트 에디션)",
+    "stream_full_en": "Global Big Tech & 4 Frontier Technologies Daily Briefing (US/KR Top 10 Creators Edition)",
+    "date": "2026-11-30",
+    "title": "🔭 [글로벌 테크 × 한·미 유튜버 10인 인사이트] 빅테크·반도체 & 4대 미래기술 데일리 브리핑",
+    "summary": "마이크로칩(Microchip)이 29일 데이터센터 솔루션(DCS) 사업부를 독립 법인 'PMC Solutions' 로 분사·상장하겠다고 선언하고, 아마존이 자체 칩 Trainium 외판 상용화 를 밀어붙이며 AI 데이터센터 인프라의 판이 커지고 있습니다. 한국은 삼성전자가 메모리개발담당 직제를 폐지해 사업부장 직할·로직개발팀 신설 로 의사결정을 단축하고, SK하이닉스는 일일 자사주 매입 한도를 2배(~70만 주)로 확대 했으며, 금융위는 29~30일 10.76조~20조 원 증안펀드 가동을 긴급 점...",
+    "tags": [
+      "NVDA",
+      "GOOGL",
+      "AMZN",
+      "MSFT",
+      "AAPL",
+      "META"
+    ],
+    "html_path": "assets/briefings/frontier-tech/2026-11-30.html"
+  },
+  {
     "id": "market-report-2026-11-29",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
