@@ -1,5 +1,25 @@
 window.DAILY_BRIEFINGS = [
   {
+    "id": "market-report-2026-12-01",
+    "stream": "market-report",
+    "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
+    "stream_label_en": "Global Tech & Superinvestor Pulse",
+    "stream_full_kr": "글로벌 테크 & 슈퍼인베스터 데일리 동향 리포트",
+    "stream_full_en": "Global Tech & Superinvestor Daily Trend Report",
+    "date": "2026-12-01",
+    "title": "글로벌 빅테크 & 슈퍼인베스터 데일리 마켓 리포트",
+    "summary": "GOOGL +7.35% 급반등(12/1 Gemini 4 단가 2배 전환 & 소송 마감) · NVDA Fleet Intelligence 의무화 · 사이버먼데이 $152~$157억 사상 첫 $150억 돌파 · 애크먼 '연말 불런' 선언 & 오늘 밤 MRVL 실적 나스닥(+1.45%)·KOSPI(+6.21%) 동반 랠리 & 사이버먼데이 $150억 벽 돌파: 11월 마지막 거래일 미국 증시는 Brent 유가($90~$91대) 안정과 VIX(23.81) 하락 속에 사이버먼데이 매출이 사상 최초로 일일 $1...",
+    "tags": [
+      "GOOGL",
+      "NVDA",
+      "AMZN",
+      "META",
+      "PLTR",
+      "AAPL"
+    ],
+    "html_path": "assets/briefings/market-report/2026-12-01.html"
+  },
+  {
     "id": "market-report-2026-11-30",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
