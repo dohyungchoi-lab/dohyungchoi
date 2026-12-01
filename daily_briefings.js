@@ -20,6 +20,26 @@ window.DAILY_BRIEFINGS = [
     "html_path": "assets/briefings/market-report/2026-12-01.html"
   },
   {
+    "id": "buffett-alpha-2026-12-01",
+    "stream": "buffett-alpha",
+    "stream_label_kr": "S&P 500 버핏 알파 스캐너",
+    "stream_label_en": "S&P 500 Buffett Alpha Scanner",
+    "stream_full_kr": "S&P 500 워런 버핏 알파 & 신규 종목 발굴 스캐너",
+    "stream_full_en": "S&P 500 Warren Buffett Alpha & Stock Discovery Scanner",
+    "date": "2026-12-01",
+    "title": "[S&P 500 Buffett Alpha] 워런 버핏형 해자·자사주소각·수주폭발 종목 발굴 리포트",
+    "summary": "[Track 1: 버핏 해자·자사주 소각] 델(DELL, +103% 매출·$25B 자사주 추가) & 가트너(IT, -13.93% S&P 1위 소각) & GE 버노바(GEV, RPO $196.7B·$20B 소각): DELL 은 11/24 Q3 FY27 실적 8-K 에서 AI 백로그 $132.3B·매출 $54.9B(+103%)·$25B 자사주 한도 확대를 발표하고도 -44.85% 눌림목(PER 13.82배) 구간에 머물러 있습니다. IT 는 S&P 500 최대 폭(-13.93% YoY)의 주식 소각(...",
+    "tags": [
+      "IT",
+      "FIX",
+      "MU",
+      "PLTR",
+      "FICO",
+      "BKNG"
+    ],
+    "html_path": "assets/briefings/buffett-alpha/2026-12-01.html"
+  },
+  {
     "id": "market-report-2026-11-30",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
