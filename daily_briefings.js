@@ -1,5 +1,25 @@
 window.DAILY_BRIEFINGS = [
   {
+    "id": "market-report-2026-12-02",
+    "stream": "market-report",
+    "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
+    "stream_label_en": "Global Tech & Superinvestor Pulse",
+    "stream_full_kr": "글로벌 테크 & 슈퍼인베스터 데일리 동향 리포트",
+    "stream_full_en": "Global Tech & Superinvestor Daily Trend Report",
+    "date": "2026-12-02",
+    "title": "글로벌 빅테크 & 슈퍼인베스터 데일리 마켓 리포트",
+    "summary": "워런 버핏 향년 96세 별세(아벨·하워드 버핏 체제 본격화) · 10Y 5.05% 돌파 속 나스닥 +1.31%(VIX 19.38) · Waymo×AMD 동맹(AMD +8.4%) · PLTR +7.22% · MRVL 실적 상회에도 시간외 숨고르기 투자의 전설 워런 버핏 별세(향년 96세) — 아벨·하워드 버핏 체제 시험대: 버크셔 해서웨이 는 12월 1일 공식 발표를 통해 명예회장 워런 버핏이 향년 96세로 평온히 별세 했음을 알렸습니다. 9월 승계 이후 하워드 G. 버핏 의장과 그렉 아벨 CEO ...",
+    "tags": [
+      "PLTR",
+      "MU",
+      "NVDA",
+      "AAPL",
+      "GOOGL",
+      "MSFT"
+    ],
+    "html_path": "assets/briefings/market-report/2026-12-02.html"
+  },
+  {
     "id": "market-report-2026-12-01",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
