@@ -20,6 +20,26 @@ window.DAILY_BRIEFINGS = [
     "html_path": "assets/briefings/market-report/2026-12-02.html"
   },
   {
+    "id": "buffett-alpha-2026-12-02",
+    "stream": "buffett-alpha",
+    "stream_label_kr": "S&P 500 버핏 알파 스캐너",
+    "stream_label_en": "S&P 500 Buffett Alpha Scanner",
+    "stream_full_kr": "S&P 500 워런 버핏 알파 & 신규 종목 발굴 스캐너",
+    "stream_full_en": "S&P 500 Warren Buffett Alpha & Stock Discovery Scanner",
+    "date": "2026-12-02",
+    "title": "[S&P 500 Buffett Alpha] 워런 버핏형 해자·자사주소각·수주폭발 종목 발굴 리포트",
+    "summary": "[Track 1: 버핏 해자·자사주 소각] 페어 아이작(FICO, 마진 90% 독점 vs VantageScore·차입 소각) & 어도비(ADBE, FCF Yield 12.2%·PER 12.5배): Track 1 2위 FICO 는 FY26 10-K 에서 Scores 영업이익률 90.2%·주식수 -7.62% 소각($3.1B 매입)을 입증했으나, FHFA '단일 그리드' 규제 리스크로 -62.60% 급락한 동시에 $1.5B 차입 ASR로 총부채가 $5.3B까지 불어난 점을 분별해야 합니다. ADBE 는...",
+    "tags": [
+      "FICO",
+      "AVGO",
+      "CAT",
+      "IT",
+      "BKNG",
+      "MU"
+    ],
+    "html_path": "assets/briefings/buffett-alpha/2026-12-02.html"
+  },
+  {
     "id": "market-report-2026-12-01",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
