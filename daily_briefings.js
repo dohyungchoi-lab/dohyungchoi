@@ -1,5 +1,25 @@
 window.DAILY_BRIEFINGS = [
   {
+    "id": "market-report-2026-12-03",
+    "stream": "market-report",
+    "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
+    "stream_label_en": "Global Tech & Superinvestor Pulse",
+    "stream_full_kr": "글로벌 테크 & 슈퍼인베스터 데일리 동향 리포트",
+    "stream_full_en": "Global Tech & Superinvestor Daily Trend Report",
+    "date": "2026-12-03",
+    "title": "글로벌 빅테크 & 슈퍼인베스터 데일리 마켓 리포트",
+    "summary": "다우 7거래일 연속 상승(51,257) vs 나스닥 -0.45% 순환매 · CRM Q3 상회에도 Q4 가이던스 부진(-9~11% 시간외) · NVDA 의회 청문회 압박 · 포스트-버핏 BRK.B 차분한 안착 다우 7거래일 연속 랠리(51,257) vs 나스닥 -0.45% — 금리 5.06% 환경의 가치·방어주 순환매: 10년물 국채금리가 ~5.06% 에 고착되고 브렌트유가 $95를 넘어서자 고밸류 기술주 차익실현(NVDA -3.2%~-4.8% · GOOGL -2.2%~-2.8%)이 출회된 반면, ...",
+    "tags": [
+      "NVDA",
+      "BRK",
+      "GOOGL",
+      "AAPL",
+      "PLTR",
+      "MSFT"
+    ],
+    "html_path": "assets/briefings/market-report/2026-12-03.html"
+  },
+  {
     "id": "market-report-2026-12-02",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
