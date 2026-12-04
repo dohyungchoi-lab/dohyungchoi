@@ -1,5 +1,25 @@
 window.DAILY_BRIEFINGS = [
   {
+    "id": "market-report-2026-12-04",
+    "stream": "market-report",
+    "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
+    "stream_label_en": "Global Tech & Superinvestor Pulse",
+    "stream_full_kr": "글로벌 테크 & 슈퍼인베스터 데일리 동향 리포트",
+    "stream_full_en": "Global Tech & Superinvestor Daily Trend Report",
+    "date": "2026-12-04",
+    "title": "글로벌 빅테크 & 슈퍼인베스터 데일리 마켓 리포트",
+    "summary": "나스닥 +0.33% 반등 vs 다우 7연승 마감(-0.2%) · NSA·빅테크 양자내성암호(PQC) 경고에 보안·양자주 폭등 & 비트코인 $52K 급락 · NVDA 상원 청문회 & 12/4 10-Q 마감일 NSA·CISA·빅테크 '포스트-양자 암호(PQC)' 긴급 경보 — 보안·양자주 폭등 vs 비트코인 $52K 투매: 12/3 미 국가안보국(NSA)·CISA와 구글·애플·MS·OpenAI·Anthropic 등이 차세대 AI·양자컴퓨팅의 암호 해독 진전을 근거로 PQC 즉각 전환 을 공동 촉구했습...",
+    "tags": [
+      "NVDA",
+      "MU",
+      "IONQ",
+      "GOOGL",
+      "PLTR",
+      "AAPL"
+    ],
+    "html_path": "assets/briefings/market-report/2026-12-04.html"
+  },
+  {
     "id": "market-report-2026-12-03",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
