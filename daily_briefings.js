@@ -20,6 +20,26 @@ window.DAILY_BRIEFINGS = [
     "html_path": "assets/briefings/market-report/2026-12-04.html"
   },
   {
+    "id": "buffett-alpha-2026-12-04",
+    "stream": "buffett-alpha",
+    "stream_label_kr": "S&P 500 버핏 알파 스캐너",
+    "stream_label_en": "S&P 500 Buffett Alpha Scanner",
+    "stream_full_kr": "S&P 500 워런 버핏 알파 & 신규 종목 발굴 스캐너",
+    "stream_full_en": "S&P 500 Warren Buffett Alpha & Stock Discovery Scanner",
+    "date": "2026-12-04",
+    "title": "[S&P 500 Buffett Alpha] 워런 버핏형 해자·자사주소각·수주폭발 종목 발굴 리포트",
+    "summary": "[Track 1: 버핏형 해자·자사주 소각] 페어 아이작(FICO, -64.32% 폭락 vs Scores 매출 +41%) & 가트너(IT, 주식수 -13.93% 소각 1위): 규제 패닉으로 52주 고점 대비 -64.32% 조정받은 FICO ( FY26 10-K )는 실제 연매출 $2.53B(+27%)·영업이익 $1.27B(+37%)·Platform ARR +72%와 $3.1B 자사주 소각(-7.62%)을 달성했으나 부채($5.26B) 증가를 병행 점검해야 합니다. IT 는 연간 유통주식수를 -13...",
+    "tags": [
+      "FICO",
+      "IT",
+      "AVGO",
+      "MU",
+      "BKNG",
+      "PLTR"
+    ],
+    "html_path": "assets/briefings/buffett-alpha/2026-12-04.html"
+  },
+  {
     "id": "market-report-2026-12-03",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
