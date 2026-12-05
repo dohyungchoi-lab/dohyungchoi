@@ -20,6 +20,26 @@ window.DAILY_BRIEFINGS = [
     "html_path": "assets/briefings/market-report/2026-12-05.html"
   },
   {
+    "id": "frontier-tech-2026-12-05",
+    "stream": "frontier-tech",
+    "stream_label_kr": "빅테크 & 4대 미래기술 (유튜버 10인)",
+    "stream_label_en": "Big Tech & 4 Frontier Techs (Top 10 Creators)",
+    "stream_full_kr": "글로벌 빅테크 & 4대 미래기술 데일리 브리핑 (한·미 Top 10 테크 유튜버 인사이트 에디션)",
+    "stream_full_en": "Global Big Tech & 4 Frontier Technologies Daily Briefing (US/KR Top 10 Creators Edition)",
+    "date": "2026-12-05",
+    "title": "🔭 [글로벌 테크 × 한·미 유튜버 10인 인사이트] 빅테크·반도체 & 4대 미래기술 데일리 브리핑",
+    "summary": "엔비디아(NVDA)가 4일 '내부통제 중대 결함'을 이유로 분기 10-Q 공시 연기를 발표하고 젠슨 황 CEO가 미 상·하원 수출통제 청문회에 소환되며 $138.81(-7.81%)로 급락했습니다. WSJ의 오픈AI Q4 매출($50B 정체·목표 20% 하회) 보도까지 겹치며 코스피(-5.01% 매도 사이드카)·닛케이(-2.76%)가 동반 급락한 반면 애플($347.09, +0.07%)은 방어에 성공했습니다.",
+    "tags": [
+      "NVDA",
+      "GOOGL",
+      "AMZN",
+      "MSFT",
+      "AAPL",
+      "TSLA"
+    ],
+    "html_path": "assets/briefings/frontier-tech/2026-12-05.html"
+  },
+  {
     "id": "buffett-alpha-2026-12-05",
     "stream": "buffett-alpha",
     "stream_label_kr": "S&P 500 버핏 알파 스캐너",
