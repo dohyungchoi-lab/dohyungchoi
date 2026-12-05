@@ -1,5 +1,25 @@
 window.DAILY_BRIEFINGS = [
   {
+    "id": "market-report-2026-12-05",
+    "stream": "market-report",
+    "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
+    "stream_label_en": "Global Tech & Superinvestor Pulse",
+    "stream_full_kr": "글로벌 테크 & 슈퍼인베스터 데일리 동향 리포트",
+    "stream_full_en": "Global Tech & Superinvestor Daily Trend Report",
+    "date": "2026-12-05",
+    "title": "글로벌 빅테크 & 슈퍼인베스터 데일리 마켓 리포트",
+    "summary": "나스닥 -2.37% · KOSPI -5.01% 동반 급락 — OpenAI 매출 정체($50B) 쇼크 & NVDA Form NT 10-Q 내부통제 취약점 시인(-8%) · 11월 NFP -6,000명 역성장 WSJ 'OpenAI 연환산 매출 $500억 정체(Q4 목표 약 20% 미달)' 보도 — AI CapEx 수익화 회의론 재점화: 9월 이후 GPT-6.2 기업·시장 반응 둔화와 Anthropic 경쟁 심화로 10~11월 매출 성장이 멈췄다는 보도가 나오며 나스닥( -2.37% )·KOSPI( -...",
+    "tags": [
+      "NVDA",
+      "AVGO",
+      "GOOGL",
+      "PLTR",
+      "AAPL",
+      "MSFT"
+    ],
+    "html_path": "assets/briefings/market-report/2026-12-05.html"
+  },
+  {
     "id": "market-report-2026-12-04",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
