@@ -20,6 +20,26 @@ window.DAILY_BRIEFINGS = [
     "html_path": "assets/briefings/market-report/2026-12-05.html"
   },
   {
+    "id": "buffett-alpha-2026-12-05",
+    "stream": "buffett-alpha",
+    "stream_label_kr": "S&P 500 버핏 알파 스캐너",
+    "stream_label_en": "S&P 500 Buffett Alpha Scanner",
+    "stream_full_kr": "S&P 500 워런 버핏 알파 & 신규 종목 발굴 스캐너",
+    "stream_full_en": "S&P 500 Warren Buffett Alpha & Stock Discovery Scanner",
+    "date": "2026-12-05",
+    "title": "[S&P 500 Buffett Alpha] 워런 버핏형 해자·자사주소각·수주폭발 종목 발굴 리포트",
+    "summary": "[Track 1: AI 서버 수주잔고($132.3B) 폭발 × -40% 역발상 Cannibal] 델 테크놀로지스(DELL) & 어도비(ADBE): 52주 고점 대비 -40.36%($355.17) 급락한 DELL ( Q3 FY27 8-K EX-99.1 )은 Q3 매출 $54.9B(+103% YoY)·AI 수주잔고 $132.3B(신규 $60.2B)·연간 가이던스 $202B(+78%) 상향과 함께 $25.0B 신규 자사주 매입 한도 를 승인했으나 AI 서버 믹스·메모리 원가 우려로 PER 14.94x(...",
+    "tags": [
+      "VRT",
+      "AVGO",
+      "MU",
+      "IT",
+      "FICO",
+      "BKNG"
+    ],
+    "html_path": "assets/briefings/buffett-alpha/2026-12-05.html"
+  },
+  {
     "id": "market-report-2026-12-04",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
