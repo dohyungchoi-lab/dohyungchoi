@@ -20,6 +20,26 @@ window.DAILY_BRIEFINGS = [
     "html_path": "assets/briefings/market-report/2026-12-06.html"
   },
   {
+    "id": "frontier-tech-2026-12-06",
+    "stream": "frontier-tech",
+    "stream_label_kr": "빅테크 & 4대 미래기술 (유튜버 10인)",
+    "stream_label_en": "Big Tech & 4 Frontier Techs (Top 10 Creators)",
+    "stream_full_kr": "글로벌 빅테크 & 4대 미래기술 데일리 브리핑 (한·미 Top 10 테크 유튜버 인사이트 에디션)",
+    "stream_full_en": "Global Big Tech & 4 Frontier Technologies Daily Briefing (US/KR Top 10 Creators Edition)",
+    "date": "2026-12-06",
+    "title": "🔭 [글로벌 테크 × 한·미 유튜버 10인 인사이트] 빅테크·반도체 & 4대 미래기술 데일리 브리핑",
+    "summary": "12월 4일 엔비디아의 SEC 10-Q 제출 연기·내부통제 '중대한 약점' 공시 와 젠슨 황 상원 청문회, WSJ의 오픈AI 연환산 매출 $50B 정체(목표 20% 미달) , Arm 특수관계인 매출 공매도 리포트 가 겹치며 필라델피아 반도체지수 -6.4%·코스피 -5.01%(매도 사이드카)·닛케이 -2.70%가 동반 급락했습니다. 반면 아마존은 엔비디아 없이 Trainium3 에서 도는 오픈웨이트 코딩 모델 'Ergo' 를 출시하고 차세대 Trainium4용 HBM4 를 두고 삼성·SK하이닉스와 ...",
+    "tags": [
+      "NVDA",
+      "AMZN",
+      "GOOGL",
+      "MSFT",
+      "AAPL",
+      "META"
+    ],
+    "html_path": "assets/briefings/frontier-tech/2026-12-06.html"
+  },
+  {
     "id": "market-report-2026-12-05",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
