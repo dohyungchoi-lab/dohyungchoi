@@ -40,6 +40,26 @@ window.DAILY_BRIEFINGS = [
     "html_path": "assets/briefings/frontier-tech/2026-12-06.html"
   },
   {
+    "id": "buffett-alpha-2026-12-06",
+    "stream": "buffett-alpha",
+    "stream_label_kr": "S&P 500 버핏 알파 스캐너",
+    "stream_label_en": "S&P 500 Buffett Alpha Scanner",
+    "stream_full_kr": "S&P 500 워런 버핏 알파 & 신규 종목 발굴 스캐너",
+    "stream_full_en": "S&P 500 Warren Buffett Alpha & Stock Discovery Scanner",
+    "date": "2026-12-06",
+    "title": "[S&P 500 Buffett Alpha] 워런 버핏형 해자·자사주소각·수주폭발 종목 발굴 리포트",
+    "summary": "[Track 1: -59% AI 공포 역발상 × 41% 시총 규모 바이백 캐니발] 인튜이트(INTU) & 데커스 브랜즈(DECK): 52주 고점 대비 -59.39%($276.65) 폭락한 INTU ( Q1 FY27 10-Q )는 Q1 영업이익 $868M(+62.5% YoY)·OCF $1,062M(+66.7%) 호실적에도 Credit Karma의 LLM AI 검색 잠식 우려로 FCF Yield 12.35%·PER 15.80x까지 하락했으나, Mailchimp를 Bending Spoons에 $3.68...",
+    "tags": [
+      "FIX",
+      "CAT",
+      "MU",
+      "AVGO",
+      "IT",
+      "FICO"
+    ],
+    "html_path": "assets/briefings/buffett-alpha/2026-12-06.html"
+  },
+  {
     "id": "market-report-2026-12-05",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
