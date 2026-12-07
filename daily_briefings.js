@@ -1,5 +1,25 @@
 window.DAILY_BRIEFINGS = [
   {
+    "id": "market-report-2026-12-07",
+    "stream": "market-report",
+    "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
+    "stream_label_en": "Global Tech & Superinvestor Pulse",
+    "stream_full_kr": "글로벌 테크 & 슈퍼인베스터 데일리 동향 리포트",
+    "stream_full_en": "Global Tech & Superinvestor Daily Trend Report",
+    "date": "2026-12-07",
+    "title": "글로벌 빅테크 & 슈퍼인베스터 데일리 마켓 리포트",
+    "summary": "나스닥·NYSE Arca 23/5 야간거래 시대 개막 & FOMC·CPI·AVGO 슈퍼위크 개전 — Apple AI 에이전트 앱스토어 검토 · Waymo-AMD 동맹 · GOOGL 배당 기준일 미 증시 역사적 '23/5 야간거래' 개막 & 선물 반등 시도 : 12/6(일) 오후 9시(ET · 한국 12/7 오전 11시)를 기점으로 나스닥과 NYSE Arca가 공식 23시간/주5일 거래 체제로 전환했습니다(21:00~24:00 ET 체결분은 익일 T+1 거래일 귀속). 지난주 금요일 S&P 500(...",
+    "tags": [
+      "AVGO",
+      "GOOGL",
+      "NVDA",
+      "PLTR",
+      "AAPL",
+      "MSFT"
+    ],
+    "html_path": "assets/briefings/market-report/2026-12-07.html"
+  },
+  {
     "id": "market-report-2026-12-06",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
