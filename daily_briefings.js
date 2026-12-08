@@ -20,6 +20,26 @@ window.DAILY_BRIEFINGS = [
     "html_path": "assets/briefings/market-report/2026-12-08.html"
   },
   {
+    "id": "buffett-alpha-2026-12-08",
+    "stream": "buffett-alpha",
+    "stream_label_kr": "S&P 500 버핏 알파 스캐너",
+    "stream_label_en": "S&P 500 Buffett Alpha Scanner",
+    "stream_full_kr": "S&P 500 워런 버핏 알파 & 신규 종목 발굴 스캐너",
+    "stream_full_en": "S&P 500 Warren Buffett Alpha & Stock Discovery Scanner",
+    "date": "2026-12-08",
+    "title": "[S&P 500 Buffett Alpha] 워런 버핏형 해자·자사주소각·수주폭발 종목 발굴 리포트",
+    "summary": "[Track 1: -32.7% 할인된 글로벌 OTA 통행료 해자 × S&P 500 1위(-13.93%) 자사주 소각 캐니발] 부킹 홀딩스(BKNG) & 가트너(IT): 25:1 액면분할 후 -32.66%($148.69) 조정받은 BKNG ( Q3 10-Q )는 3분기 Priceline 관련 일회성 FTC 합의 충당금(-$900M 매출 차감·$100M 손실 충당) 착시를 제거하면 핵심 숙박일수(+7% YoY)가 재가속 중이며, 9M FCF $7,820M을 상회하는 $9,900M 자사주 소각(-5.5...",
+    "tags": [
+      "BKNG",
+      "IT",
+      "MU",
+      "AVGO",
+      "FICO",
+      "PLTR"
+    ],
+    "html_path": "assets/briefings/buffett-alpha/2026-12-08.html"
+  },
+  {
     "id": "market-report-2026-12-07",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
