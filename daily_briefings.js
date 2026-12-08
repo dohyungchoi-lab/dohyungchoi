@@ -1,5 +1,25 @@
 window.DAILY_BRIEFINGS = [
   {
+    "id": "market-report-2026-12-08",
+    "stream": "market-report",
+    "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
+    "stream_label_en": "Global Tech & Superinvestor Pulse",
+    "stream_full_kr": "글로벌 테크 & 슈퍼인베스터 데일리 동향 리포트",
+    "stream_full_en": "Global Tech & Superinvestor Daily Trend Report",
+    "date": "2026-12-08",
+    "title": "글로벌 빅테크 & 슈퍼인베스터 데일리 마켓 리포트",
+    "summary": "TSLA-SpaceX 합병 결렬(-10.4%) & NVDA 내부통제 쇼크(-5.7%)에 지수 급락 vs META(+4.2%)·GOOGL(+0.8%)·AAPL(+0.7%) 방어 — 오늘 밤 FOMC 개막 개별 악재 충격이 지수 압박 — TSLA-SpaceX 합병 결렬 8-K(-10.36%) & NVDA 내부통제 여진(-5.72%) : 월요일(12/7) 미 증시는 Tesla가 SEC Form 8-K를 통해 SpaceX와의 $3.4조 규모 합병 논의를 밸류에이션 이견으로 공식 종료하면서 급락(-10.3...",
+    "tags": [
+      "TSLA",
+      "NVDA",
+      "META",
+      "GOOGL",
+      "AAPL",
+      "AVGO"
+    ],
+    "html_path": "assets/briefings/market-report/2026-12-08.html"
+  },
+  {
     "id": "market-report-2026-12-07",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
@@ -18,6 +38,26 @@ window.DAILY_BRIEFINGS = [
       "MSFT"
     ],
     "html_path": "assets/briefings/market-report/2026-12-07.html"
+  },
+  {
+    "id": "buffett-alpha-2026-12-07",
+    "stream": "buffett-alpha",
+    "stream_label_kr": "S&P 500 버핏 알파 스캐너",
+    "stream_label_en": "S&P 500 Buffett Alpha Scanner",
+    "stream_full_kr": "S&P 500 워런 버핏 알파 & 신규 종목 발굴 스캐너",
+    "stream_full_en": "S&P 500 Warren Buffett Alpha & Stock Discovery Scanner",
+    "date": "2026-12-07",
+    "title": "[S&P 500 Buffett Alpha] 워런 버핏형 해자·자사주소각·수주폭발 종목 발굴 리포트",
+    "summary": "[Track 1: S&P 500 1위 -13.93% 캐니발 & 전력망 $196.7B RPO] 가트너(IT) · 조에티스(ZTS) · GE 버노바(GEV): 주식수 감소율 S&P 500 전체 1위(-13.93% YoY)인 IT ($189.74, -26.14%)는 Q3 10-Q 상 표면 매출(-1.3%) 역성장이 2월 Digital Markets 매각 착시일 뿐 본업 Insights(+1.7%, 매출총공헌율 77.6%)와 계약가치($5.3B, +2.5%)는 확장 중입니다. ZTS ($81.50, -3...",
+    "tags": [
+      "IT",
+      "NVDA",
+      "MU",
+      "AVGO",
+      "FICO",
+      "BKNG"
+    ],
+    "html_path": "assets/briefings/buffett-alpha/2026-12-07.html"
   },
   {
     "id": "market-report-2026-12-06",
