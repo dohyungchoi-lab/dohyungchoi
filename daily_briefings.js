@@ -20,6 +20,26 @@ window.DAILY_BRIEFINGS = [
     "html_path": "assets/briefings/market-report/2026-12-09.html"
   },
   {
+    "id": "frontier-tech-2026-12-09",
+    "stream": "frontier-tech",
+    "stream_label_kr": "빅테크 & 4대 미래기술 (유튜버 10인)",
+    "stream_label_en": "Big Tech & 4 Frontier Techs (Top 10 Creators)",
+    "stream_full_kr": "글로벌 빅테크 & 4대 미래기술 데일리 브리핑 (한·미 Top 10 테크 유튜버 인사이트 에디션)",
+    "stream_full_en": "Global Big Tech & 4 Frontier Technologies Daily Briefing (US/KR Top 10 Creators Edition)",
+    "date": "2026-12-09",
+    "title": "🔭 [글로벌 테크 × 한·미 유튜버 10인 인사이트] 빅테크·반도체 & 4대 미래기술 데일리 브리핑",
+    "summary": "12월 8일 마이크로소프트가 미 의회에 2027년 상반기 강제 AI 안전 입법·클라우드 KYC 를 제안하며 +3.99% 급등해 나스닥(+0.84%) 반등을 주도했습니다. 반면 미 법무부(DOJ)의 싱가포르 Megaspeed AI 칩 밀수 기소 가 이어진 엔비디아(-0.77%)는 주춤했고, 아시아에서는 코스피(+2.00%·SK하이닉스 +2.92%) 와 닛케이(+0.65%·6만선 회복·SBG +7.5%) 가 급락장을 딛고 반등했으며 라피더스는 2nm 생태계(CORE)를 37개사로 확장 했습니다. 주말...",
+    "tags": [
+      "AVGO",
+      "MSFT",
+      "NVDA",
+      "GOOGL",
+      "AMZN",
+      "META"
+    ],
+    "html_path": "assets/briefings/frontier-tech/2026-12-09.html"
+  },
+  {
     "id": "market-report-2026-12-08",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
