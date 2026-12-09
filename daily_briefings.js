@@ -1,5 +1,25 @@
 window.DAILY_BRIEFINGS = [
   {
+    "id": "market-report-2026-12-09",
+    "stream": "market-report",
+    "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
+    "stream_label_en": "Global Tech & Superinvestor Pulse",
+    "stream_full_kr": "글로벌 테크 & 슈퍼인베스터 데일리 동향 리포트",
+    "stream_full_en": "Global Tech & Superinvestor Daily Trend Report",
+    "date": "2026-12-09",
+    "title": "글로벌 빅테크 & 슈퍼인베스터 데일리 마켓 리포트",
+    "summary": "FOMC D-Day 전야 나스닥 24,000선 회복(MSFT +4.0%·PLTR +4.0%) · Waymo 5개 도시 61% 확장 · Apple iOS 27.3 RC · 오늘 밤 NVDA 10-Q·AVGO 실적 FOMC D-Day 전야 반등 — 나스닥 24,000선 회복(MSFT +3.99% · PLTR +3.97% · META +1.54%) : 12/8(화) 미 증시는 이틀간의 급락을 딛고 S&P 500(+0.48%)·나스닥(+0.84%)·다우(+0.63%)가 동반 반등했습니다. 오늘(12/9 ...",
+    "tags": [
+      "MSFT",
+      "PLTR",
+      "NVDA",
+      "AVGO",
+      "META",
+      "TSLA"
+    ],
+    "html_path": "assets/briefings/market-report/2026-12-09.html"
+  },
+  {
     "id": "market-report-2026-12-08",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
