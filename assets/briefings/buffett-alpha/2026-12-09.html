@@ -1,0 +1,1016 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>[S&amp;P 500 Buffett Alpha] 2026-12-09 워런 버핏형 해자·자사주소각·수주폭발 종목 발굴 리포트</title>
+<style>
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.6;
+    color: #202124;
+    background-color: #f8f9fa;
+    margin: 0;
+    padding: 24px 16px;
+  }
+  .container {
+    max-width: 960px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+    overflow: hidden;
+    border: 1px solid #dadce0;
+  }
+  .header {
+    background: linear-gradient(135deg, #1a73e8 0%, #0d47a1 100%);
+    color: #ffffff;
+    padding: 32px 28px;
+  }
+  .header h1 {
+    margin: 0 0 8px 0;
+    font-size: 25px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+  }
+  .header .meta {
+    font-size: 14px;
+    opacity: 0.92;
+  }
+  .content {
+    padding: 28px;
+  }
+  .exec-summary {
+    background: #e8f0fe;
+    border-left: 5px solid #1a73e8;
+    padding: 20px 24px;
+    border-radius: 6px;
+    margin-bottom: 32px;
+  }
+  .exec-summary h2 {
+    margin: 0 0 12px 0;
+    font-size: 19px;
+    color: #1967d2;
+  }
+  .exec-summary ul {
+    margin: 0;
+    padding-left: 20px;
+  }
+  .exec-summary li {
+    margin-bottom: 10px;
+    font-size: 15px;
+  }
+  .exec-summary a {
+    color: #1557b0;
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .exec-summary a:hover { text-decoration: underline; }
+  .section-title {
+    font-size: 21px;
+    font-weight: 700;
+    color: #202124;
+    border-bottom: 2px solid #e8eaed;
+    padding-bottom: 10px;
+    margin-top: 36px;
+    margin-bottom: 20px;
+  }
+  .card {
+    background: #ffffff;
+    border: 1px solid #dadce0;
+    border-radius: 10px;
+    padding: 22px;
+    margin-bottom: 24px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+  }
+  .card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    border-bottom: 1px solid #f1f3f4;
+    padding-bottom: 12px;
+    margin-bottom: 16px;
+  }
+  .card-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1a73e8;
+  }
+  .badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600;
+  }
+  .badge-blue { background-color: #e8f0fe; color: #1a73e8; }
+  .badge-green { background-color: #e6f4ea; color: #137333; }
+  .badge-purple { background-color: #f3e8fd; color: #9334e6; }
+  .badge-amber { background-color: #fef7e0; color: #b06000; }
+  .badge-red { background-color: #fce8e6; color: #c5221f; }
+  .metrics-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    gap: 12px;
+    margin-bottom: 16px;
+    background: #f8f9fa;
+    padding: 14px;
+    border-radius: 8px;
+  }
+  .metric-item { text-align: center; }
+  .metric-label {
+    font-size: 12px;
+    color: #5f6368;
+    margin-bottom: 4px;
+  }
+  .metric-val {
+    font-size: 16px;
+    font-weight: 700;
+    color: #202124;
+  }
+  .metric-highlight { color: #1a73e8; }
+  .metric-green { color: #137333; }
+  .metric-red { color: #d93025; }
+  .narrative-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: #3c4043;
+    margin-top: 14px;
+    margin-bottom: 4px;
+  }
+  .narrative-desc {
+    font-size: 14px;
+    color: #3c4043;
+    margin-bottom: 10px;
+    line-height: 1.6;
+  }
+  .narrative-desc a {
+    color: #1a73e8;
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .narrative-desc a:hover { text-decoration: underline; }
+  .sec-links {
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px dashed #e8eaed;
+    font-size: 13px;
+    line-height: 1.8;
+  }
+  .sec-links a {
+    color: #1a73e8;
+    text-decoration: none;
+    margin-right: 14px;
+    font-weight: 500;
+  }
+  .sec-links a:hover { text-decoration: underline; }
+  .table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  .data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 16px;
+    font-size: 13px;
+  }
+  .data-table th {
+    background-color: #f1f3f4;
+    color: #3c4043;
+    padding: 10px 8px;
+    text-align: left;
+    font-weight: 600;
+    border-bottom: 2px solid #dadce0;
+    white-space: nowrap;
+  }
+  .data-table td {
+    padding: 10px 8px;
+    border-bottom: 1px solid #e8eaed;
+  }
+  .data-table td a {
+    color: #1a73e8;
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .data-table td a:hover { text-decoration: underline; }
+  .data-table tr:hover { background-color: #f8f9fa; }
+  .footer {
+    background: #f1f3f4;
+    color: #5f6368;
+    padding: 20px 28px;
+    font-size: 12px;
+    text-align: center;
+    border-top: 1px solid #dadce0;
+  }
+  @media (max-width: 600px) {
+    body { padding: 12px 8px; }
+    .header { padding: 22px 18px; }
+    .header h1 { font-size: 20px; }
+    .content { padding: 18px 16px; }
+    .card { padding: 16px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <h1>[S&amp;P 500 Buffett Alpha] 워런 버핏형 해자·자사주소각·수주폭발 종목 발굴 리포트</h1>
+    <div class="meta">기준일: 2026-12-09 (2026-12-09 00:02:13 UTC 스캔) | S&amp;P 500 503개사 전수 스캔 (SEC EDGAR XBRL &amp; Form 4 Code P 결합)</div>
+  </div>
+  <div class="content">
+
+    <!-- Executive Summary -->
+    <div class="exec-summary">
+      <h2>1. Executive Summary: 오늘의 S&amp;P 500 전수 스캔 3줄 요약</h2>
+      <ul>
+        <li><strong>[Track 1: 12/8 신규 10-Q RPO $174B 폭발 × -65% 통행료 해자 낙폭 × 오늘(12/9) 실적 시험대] 델(DELL)·FICO·어도비(ADBE):</strong> 어제(12/8) <a href='https://www.sec.gov/Archives/edgar/data/1571996/000157199626000054/dell-20261030.htm' target='_blank'>Q3 FY27 10-Q</a>를 신규 공시한 <strong>DELL</strong>($341.99, -42.57%)은 ISG 매출 +197.5% YoY($41.97B)·<strong>RPO ~$174B</strong>(12개월 내 83% 인식)와 9M <strong>$9.80B 자사주 소각(-4.96% YoY, 잔여한도 ~$29.0B)</strong>을 입증했으나 재고 급증($29.44B)을 함께 점검해야 합니다. <strong>FICO</strong>($644.11, -65.35%, ROIC 83.45%)는 FHFA의 VantageScore 4.0 전면 허용 및 부채 상환을 위한 바이백 일시 중단으로 급락했으며, <strong>ADBE</strong>($220.58, FCF Yield 12.34%, 주식수 -6.16%)는 <strong>오늘(12/9) 장 마감 후 신임 CEO Anil Chakravarthy 체제 첫 Q4 실적</strong>을 발표합니다.</li>
+        <li><strong>[Track 2: AI 전력·냉각 선수금 +189% 순현금 전환 × 오늘(12/9) MU·AVGO 빅이벤트 D-Day] 버티브(VRT)·마이크론(MU)·브로드컴(AVGO):</strong> -52.93% 조정받은 <strong>VRT</strong>($178.85)는 <a href='https://www.sec.gov/Archives/edgar/data/1674101/000162828026067893/vrt-20260930.htm' target='_blank'>Q3 10-Q</a>상 매출 +61.2%·9M OCF $2,660.6M(+139.9%, 선수금 $4.12B)으로 순현금($654.7M) 전환 및 <a href='https://www.sec.gov/Archives/edgar/data/1674101/000162828026073564/vrt-20261113.htm' target='_blank'>11/13 8-K</a> 배당 +60% 인상을 단행했습니다. 한편 <strong>오늘(12/9)은 Track 2 #1 MU($665.15, -47.0%)의 CHIPS Act 2년 자사주 락업 만료($35.16B 한도 해금) 당일이자 #3 AVGO($312.04, -36.96%)의 Q4 FY26 실적발표일</strong>로 AI 인프라 섹터 변동성 분수령이 됩니다.</li>
+        <li><strong>[Track 3: CEO $2.55M 비계획 재량 매수 × Anthropic 워런트·RPO $19.9B vs CapEx 95% 소진 경고등] 아카마이(AKAM):</strong> CEO F. Thomson Leighton이 10b5-1 없이 순수 재량으로 $2.55M을 장내 매수(<a href='https://www.sec.gov/Archives/edgar/data/1086222/000110623226000012/xslF345X06/wk-form4_1794605027.xml' target='_blank'>11/13 Form 4</a>)한 <strong>AKAM</strong>($113.62, -31.33%)은 <a href='https://www.sec.gov/Archives/edgar/data/1086222/000108622226000100/akam-20260930.htm' target='_blank'>Q3 10-Q</a>에서 <strong>Anthropic 대상 시리즈B 우선주 워런트(보통주 774만 주 규모, +$9B 계약 연계) 및 RPO $19.9B(+76.7%)</strong>가 확인됐습니다. 단, 9M CapEx/SW($1,022.8M)가 OCF의 95%를 소진하고 <a href='https://www.sec.gov/Archives/edgar/data/1086222/000119312526458699/d58145d8k.htm' target='_blank'>11/12 8-K</a>로 $2.5B 전환사채를 추가 발행해 현금흐름 검증이 필수입니다.</li>
+      </ul>
+    </div>
+
+    <!-- Top Alpha Deep-Dive -->
+    <div class="section-title">2. Top Alpha Deep-Dive: SEC 공시 원문 검증 기반 심층 분석 (5선)</div>
+
+    <!-- Candidate 1: DELL -->
+    <div class="card">
+      <div class="card-header">
+        <div class="card-title">1) 델 테크놀로지스 (Dell Technologies Inc. / NYSE: DELL)</div>
+        <span class="badge badge-blue">Track 1 #10 · 12/8 신규 10-Q: ROIC 59.06% · RPO ~$174B (+200%) · 주식수 -4.96%</span>
+      </div>
+      <div class="metrics-grid">
+        <div class="metric-item">
+          <div class="metric-label">현재가</div>
+          <div class="metric-val">$341.99</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-label">52주 고점 낙폭</div>
+          <div class="metric-val metric-red">-42.57%</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-label">FCF Yield / PER</div>
+          <div class="metric-val metric-green">5.30% / 14.39x</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-label">ROIC</div>
+          <div class="metric-val metric-highlight">59.06%</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-label">주식수 증감 (YoY)</div>
+          <div class="metric-val metric-green">-4.96%</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-label">RPO / 잔여 바이백</div>
+          <div class="metric-val metric-green">~$174B / $29.0B</div>
+        </div>
+      </div>
+      <div class="narrative-title">📌 SEC 10-Q (12/8 신규 공시) 원문 검증 &amp; 워런 버핏의 시각 (AI 인프라 수주 $174B × $29B 자사주 소각 화력)</div>
+      <div class="narrative-desc">
+        어제(12/8) 제출된 <a href='https://www.sec.gov/Archives/edgar/data/1571996/000157199626000054/dell-20261030.htm' target='_blank'>Q3 FY27 Form 10-Q (10/30 결산)</a> 원문 검증 결과, Q3 매출은 <strong>$54,937M(+103.4% YoY vs $27,005M)</strong>, 영업이익은 <strong>$7,442M(+251.2% YoY)</strong>, 순이익은 <strong>$5,673M(EPS $8.82)</strong>을 기록했습니다. 핵심 동력인 <strong>ISG(인프라 솔루션) Q3 매출이 $41,974M(+197.5% YoY)·영업이익 $7,118M(+308.4%, 마진 17.0%)</strong>으로 폭증했고, 계약 기준 잔여이행의무(RPO)는 <strong>약 $174B(향후 12개월 내 83% 인식, 이연수익 $32,851M 포함)</strong>에 달해 단기 M&amp;A 착시가 아닌 순수 AI 서버·네트워킹·스토리지 유기적 수주 폭발임을 입증했습니다. 9M OCF $10,765M(전년 $6,511M) - CapEx $3,187M = <strong>9M FCF $7,578M</strong>을 바탕으로 9M간 <strong>$9,803M(~2,900만 주) 자사주 소각</strong>을 집행했으며, <a href='https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/dell-20261124.htm' target='_blank'>11/24 이사회 $25.0B 추가 승인</a>으로 <strong>잔여 매입한도 ~$29.0B</strong>를 확보했습니다.
+      </div>
+      <div class="narrative-title">⚠️ 52주 고점 대비 조정(-42.57%) 원인 &amp; 포렌식 리스크 체크</div>
+      <div class="narrative-desc">
+        주가 조정 배경은 <strong>① HBM·엔터프라이즈 NAND 등 AI 서버 핵심 부품 공급 병목에 따른 출하 지연 우려</strong>(10-Q Note 9에 출하 비선형성 및 글로벌 공급 제약 명시)와 <strong>② 저마진 AI 서버 비중 확대에 따른 총이익률(Q3 21.0%) 압박 경계감</strong>입니다. 재무제표 포렌식 측면에서 AI 서버 선적 대기 물량 증가로 <strong>재고자산이 $29,444M(연초 $10,437M 대비 +$19.0B, 9M 현금유출 -$19,281M)</strong>·매출채권 $28,948M(-$11,465M)으로 급증했고, 총부채 $37,697M(장기 $31,205M+단기 $6,492M, DFS 비소구 부채 $9,640M 포함) vs 현금 $13,553M·자본총계 -$456M 구조를 병행 점검해야 합니다.
+      </div>
+      <div class="sec-links">
+        🔗 SEC 원문:
+        <a href='https://www.sec.gov/Archives/edgar/data/1571996/000157199626000054/dell-20261030.htm' target='_blank'>12/8 Q3 FY27 Form 10-Q</a>
+        <a href='https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/dell-20261124.htm' target='_blank'>11/24 Q3 실적 Form 8-K</a>
+        <a href='https://www.sec.gov/Archives/edgar/data/1571996/000208680026000012/xslF345X06/wk-form4_1795615999.xml' target='_blank'>11/25 Form 4</a>
+      </div>
+    </div>
+
+    <!-- Candidate 2: FICO -->
+    <div class="card">
+      <div class="card-header">
+        <div class="card-title">2) 페어 아이작 (Fair Isaac Corporation / NYSE: FICO)</div>
+        <span class="badge badge-purple">Track 1 #2 × Track 1B #7: ROIC 83.45% · 낙폭 -65.35% · 주식수 -7.62%</span>
+      </div>
+      <div class="metrics-grid">
+        <div class="metric-item">
+          <div class="metric-label">현재가</div>
+          <div class="metric-val">$644.11</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-label">52주 고점 낙폭</div>
+          <div class="metric-val metric-red">-65.35%</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-label">FCF Yield / PER</div>
+          <div class="metric-val metric-green">7.51% / 17.74x</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-label">ROIC</div>
+          <div class="metric-val metric-highlight">83.45%</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-label">주식수 증감 (YoY)</div>
+          <div class="metric-val metric-green">-7.62%</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-label">Scores 영업이익률</div>
+          <div class="metric-val metric-highlight">90% ($1.49B)</div>
+        </div>
+      </div>
+      <div class="narrative-title">📌 SEC 10-K 원문 검증 &amp; 워런 버핏의 시각 (영업이익률 90% 통행료 해자 × FHFA 규제 공포 역발상)</div>
+      <div class="narrative-desc">
+        <a href='https://www.sec.gov/Archives/edgar/data/814547/000081454726000042/fico-20260930.htm' target='_blank'>FY2026 Form 10-K (2026-11-06 제출)</a> 원문 검증 결과, FICO FY26 매출은 <strong>$2,534.9M(+27% YoY)</strong>, GAAP 영업이익은 <strong>$1,265.7M(+37% YoY, 마진 49.9%)</strong>, 순이익은 $835.0M(+28% YoY)을 기록했습니다. 핵심 해자인 <strong>Scores 부문이 매출 $1,652.2M(+41% YoY, 전사 65%)·영업이익 $1,489.9M(영업이익률 90%!)</strong>으로 모기지·카드·오토 여신 가격 결정력을 입증했고, Software 부문(FICO Platform)도 $882.7M(+7% YoY, 영업이익률 28%)으로 안정적입니다. FY26 OCF <strong>$1,072.1M(+37.7% YoY)</strong>에서 유형자산·SW CapEx가 단 <strong>$37.7M(매출의 1.5%)</strong>에 불과해 <strong>FY26 FCF $1,034.4M</strong>을 창출했으며, 연간 <strong>$3,046.0M 자사주 소각</strong>(6월 $1.5B ASR 포함, 기말 유통주식 2,376만 주→2,138만 주)으로 주당 가치를 극대화해 왔습니다.
+      </div>
+      <div class="narrative-title">⚠️ 52주 고점 대비 폭락(-65.35%) 원인 &amp; 해자 균열 포렌식 체크</div>
+      <div class="narrative-desc">
+        고점($1,858.91) 대비 -65.35% 급락은 단순 밸류에이션 조정이 아닌 <strong>구조적 해자 위협</strong>을 반영합니다. 10-K Item 1A에 명시된 대로 <strong>① FHFA가 2026년 4월(승인 대출기관)·9월(전 대출기관) 모기지 심사에서 3대 신평사(Experian·Equifax·TransUnion) 합작사 VantageScore 4.0 수용('Lender Choice')을 공식화</strong>하며 경쟁사 99센트 저가 공세에 직면했고, <strong>② 모기지 맞춤형 계약 전환 과정에서 FY27 연간 가이던스 제시를 중단</strong>했습니다. 또한 <strong>③ 자사주 매입 레버리지로 총부채가 $5,259.1M(현금 $217.6M, 이자비용 $223.3M +67% YoY)까지 불어나 부채 상환 우선 전환 및 바이백 일시 중단</strong>에 들어갔습니다. 버핏 시각에서는 "일시적 규제 노이즈 후 카드·오토·금융기관 표준 락인 유지 여부"를 Q1~Q2 FY27 Scores 단가·점유율 데이터로 확인해야 합니다.
+      </div>
+      <div class="sec-links">
+        🔗 SEC 원문:
+        <a href='https://www.sec.gov/Archives/edgar/data/814547/000081454726000042/fico-20260930.htm' target='_blank'>FY26 Form 10-K (11/6)</a>
+        <a href='https://www.sec.gov/Archives/edgar/data/814547/000081454726000037/fico-20261104.htm' target='_blank'>Q4 실적 Form 8-K (11/4)</a>
+        <a href='https://www.sec.gov/Archives/edgar/data/814547/000121465926015112/xslF345X06/marketforms-74483.xml' target='_blank'>12/4 Form 4</a>
+      </div>
+    </div>
+
+    <!-- Candidate 3: ADBE -->
+    <div class="card">
+      <div class="card-header">
+        <div class="card-title">3) 어도비 (Adobe Inc. / NASDAQ: ADBE)</div>
+        <span class="badge badge-amber">Track 1 #7 × Track 1B #13: 오늘(12/9) 장마감 Q4 실적 &amp; 신임 CEO 데뷔 · FCFY 12.34%</span>
+      </div>
+      <div class="metrics-grid">
+        <div class="metric-item">
+          <div class="metric-label">현재가</div>
+          <div class="metric-val">$220.58</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-label">52주 고점 낙폭</div>
+          <div class="metric-val metric-red">-39.19%</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-label">FCF Yield / PER</div>
+          <div class="metric-val metric-green">12.34% / 12.31x</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-label">ROIC</div>
+          <div class="metric-val metric-highlight">41.42%</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-label">주식수 증감 (YoY)</div>
+          <div class="metric-val metric-green">-6.16%</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-label">RPO / 잔여 한도</div>
+          <div class="metric-val metric-green">$22.16B / $24.55B</div>
+        </div>
+      </div>
+      <div class="narrative-title">📌 SEC 10-Q 원문 검증 &amp; 오늘(12/9) 실적 관전 포인트 (FCF Yield 12.3% × $24.55B 바이백 실탄)</div>
+      <div class="narrative-desc">
+        <strong>오늘(12/9) 장 마감 후 FY26 Q4 실적 발표와 함께 12/1 취임한 신임 CEO Anil Chakravarthy의 첫 공식 데뷔전</strong>이 열립니다. <a href='https://www.sec.gov/Archives/edgar/data/796343/000079634326000156/adbe-20260828.htm' target='_blank'>Q3 FY26 Form 10-Q (9/22 제출)</a> 검증 결과, 9M 매출 <strong>$19,776M(+12.5% YoY; 구독 매출 $19,196M, 비중 97.1%)</strong>·영업이익 <strong>$7,010M(마진 35.4%)</strong>·9M OCF <strong>$7,646M(+11.3% YoY)</strong> - CapEx $180M = <strong>9M FCF $7,466M</strong>으로 여전히 소프트웨어 업계 최상위 현금창출력을 유지 중입니다. 확정 수주잔고 <strong>RPO는 $22.16B</strong>(12개월 내 ~67% 인식)이며, 9M간 오픈마켓에서 <strong>2,610만 주($6,820M)를 소각</strong>한 데 이어 4월 신규 승인된 $25B 한도 중 <strong>$24.55B(현재 시총 $85.9B의 28.6%)</strong>가 고스란히 남아 있어 12x대 PER에서 강력한 주당가치 복리(Cannibal)가 작동 중입니다.
+      </div>
+      <div class="narrative-title">⚠️ 52주 고점 대비 조정(-39.19%) 원인 &amp; 포렌식 체크포인트</div>
+      <div class="narrative-desc">
+        시장의 핵심 공포는 <strong>① 생성형 AI 이미지·영상 툴 확산에 따른 시트(Seat) 기반 Creative Cloud 가격 결정력 둔화 우려</strong>와 <strong>② 4월 28일 Semrush $1,874M 현금 인수(영업권 $1,251M 추가) 등 GEO/에이전트 검색 방어 M&amp;A 비용</strong>, 9M SBC $1,582M·영업권 손상 $70M·소송 우발손실 $92M입니다. 오늘 밤 실적발표에서 <strong>Net New ARR 및 RPO 성장률 재가속 여부와 신임 CEO의 FY27 가이던스</strong>가 FCF Yield 12.34% 저평가 해소의 직접 촉매가 됩니다.
+      </div>
+      <div class="sec-links">
+        🔗 SEC 원문:
+        <a href='https://www.sec.gov/Archives/edgar/data/796343/000079634326000156/adbe-20260828.htm' target='_blank'>Q3 FY26 Form 10-Q (9/22)</a>
+        <a href='https://www.sec.gov/Archives/edgar/data/796343/000079634326000147/adbe-20260910.htm' target='_blank'>9/10 Q3 실적 Form 8-K</a>
+        <a href='https://www.sec.gov/Archives/edgar/data/796343/000158480526000003/xslF345X06/wk-form4_1796162824.xml' target='_blank'>12/1 Form 4</a>
+      </div>
+    </div>
+
+    <!-- Candidate 4: VRT -->
+    <div class="card">
+      <div class="card-header">
+        <div class="card-title">4) 버티브 홀딩스 (Vertiv Holdings Co / NYSE: VRT)</div>
+        <span class="badge badge-green">Track 2 #6: Q3 매출 +61.2% · 선수금 $4.12B (+189%) · 순현금 전환 &amp; 배당 +60%</span>
+      </div>
+      <div class="metrics-grid">
+        <div class="metric-item">
+          <div class="metric-label">현재가</div>
+          <div class="metric-val">$178.85</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-label">52주 고점 낙폭</div>
+          <div class="metric-val metric-red">-52.93%</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-label">FCF Yield / PER</div>
+          <div class="metric-val metric-green">4.53% / 33.45x</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-label">ROIC</div>
+          <div class="metric-val metric-highlight">27.24%</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-label">Q3 매출 / 영업이익</div>
+          <div class="metric-val metric-green">+61.2% / +90.4%</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-label">계약부채 (선수금)</div>
+          <div class="metric-val metric-green">$4.12B (+127% YTD)</div>
+        </div>
+      </div>
+      <div class="narrative-title">📌 SEC 10-Q &amp; 11/13 8-K 원문 검증 (AI 액체냉각·전력 병목 × 현금선수금 폭발)</div>
+      <div class="narrative-desc">
+        <a href='https://www.sec.gov/Archives/edgar/data/1674101/000162828026067893/vrt-20260930.htm' target='_blank'>Q3 2026 Form 10-Q (10/28 제출)</a> 원문 검증 결과, 버티브 Q3 매출은 <strong>$4,312.8M(+61.2% YoY vs $2,675.8M; 제품 +64.2%, 서비스 +46.4%)</strong>, Q3 영업이익은 <strong>$983.8M(+90.4% YoY, 마진 22.8% +350bps)</strong>으로 가파른 영업레버리지를 입증했습니다. 9M 기준 매출 $10,236.6M(+39.3% YoY)·영업이익 $2,061.8M(+65.0%)을 기록한 가운데, <strong>9M OCF가 $2,660.6M(+139.9% YoY vs $1,108.9M)</strong>으로 폭증했고 CapEx($425.0M)·SW($5.3M) 차감 후 <strong>9M FCF $2,230.3M</strong>을 창출했습니다. 핵심 질적 지표인 고객 <strong>선수금(Deferred Revenue)이 9/30 기준 $4,120.5M(연말 $1,814.7M 대비 +127%, 9M 현금유입 +$2,312.9M)</strong>으로 치솟으며 현금 $3,583.2M vs 총부채 $2,928.5M으로 <strong>순현금 $654.7M 체제 전환</strong>에 성공했고, <a href='https://www.sec.gov/Archives/edgar/data/1674101/000162828026073564/vrt-20261113.htm' target='_blank'>11/13 Form 8-K</a>로 연간 배당을 $0.25→$0.40(+60%) 인상했습니다.
+      </div>
+      <div class="narrative-title">⚠️ 52주 고점 대비 조정(-52.93%) 원인 &amp; 포렌식 리스크 체크</div>
+      <div class="narrative-desc">
+        고점 대비 -52.93% 조정은 <strong>① 하이퍼스케일러 AI CapEx 피크아웃 우려에 따른 멀티플 압축</strong>과 <strong>② 33.45x PER(FCF Yield 4.53%) 밸류에이션 부담</strong>이 주원인입니다. 10-Q상 9M 재고(-$1,814.9M)·매출채권(-$1,276.1M) 유출이 선수금·매입채무(+1,409.0M)로 상쇄되고 있으나, 대형 고객과의 계약 협상력 및 고정가격 장기계약 원가 변동 위험, UAE 등 글로벌 증설 실행력을 지속 추적해야 합니다($3.0B 자사주 한도 미집행 상태).
+      </div>
+      <div class="sec-links">
+        🔗 SEC 원문:
+        <a href='https://www.sec.gov/Archives/edgar/data/1674101/000162828026067893/vrt-20260930.htm' target='_blank'>Q3 2026 Form 10-Q (10/28)</a>
+        <a href='https://www.sec.gov/Archives/edgar/data/1674101/000162828026073564/vrt-20261113.htm' target='_blank'>11/13 배당인상 Form 8-K</a>
+        <a href='https://www.sec.gov/Archives/edgar/data/1674101/000162828026077115/xslF345X06/wk-form4_1796332664.xml' target='_blank'>12/3 Form 4</a>
+      </div>
+    </div>
+
+    <!-- Candidate 5: AKAM -->
+    <div class="card">
+      <div class="card-header">
+        <div class="card-title">5) 아카마이 테크놀로지스 (Akamai Technologies, Inc. / NASDAQ: AKAM)</div>
+        <span class="badge badge-red">Track 3 #4: CEO $2.55M 재량 매수 · Anthropic 워런트·RPO $19.9B vs CapEx 95% 소진</span>
+      </div>
+      <div class="metrics-grid">
+        <div class="metric-item">
+          <div class="metric-label">현재가</div>
+          <div class="metric-val">$113.62</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-label">52주 고점 낙폭</div>
+          <div class="metric-val metric-red">-31.33%</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-label">FCF Yield / PER</div>
+          <div class="metric-val">1.29% / 44.06x</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-label">ROIC</div>
+          <div class="metric-val">3.41%</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-label">CEO 재량 매수</div>
+          <div class="metric-val metric-green">$2.55M ($85.08)</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-label">RPO (Q3 10-Q)</div>
+          <div class="metric-val metric-green">$19.9B (+76.7%)</div>
+        </div>
+      </div>
+      <div class="narrative-title">📌 SEC 10-Q &amp; Form 4 원문 검증 (Anthropic 774만 주 워런트·RPO $19.9B × CEO 비계획 직접 매수)</div>
+      <div class="narrative-desc">
+        F. Thomson Leighton CEO가 11/13일 10b5-1 계획 없는 순수 재량(`aff10b5One=0`)으로 30,000주($85.08, <strong>$2.55M</strong>)를 장내 매수(<a href='https://www.sec.gov/Archives/edgar/data/1086222/000110623226000012/xslF345X06/wk-form4_1794605027.xml' target='_blank'>Form 4</a>)한 배경이 <a href='https://www.sec.gov/Archives/edgar/data/1086222/000108622226000100/akam-20260930.htm' target='_blank'>Q3 2026 Form 10-Q</a> 각주에서 명확히 포착됐습니다. Q3 매출 $1,122.0M(+6.4% YoY) 중 <strong>Cloud Infrastructure Services(CIS)가 $108.8M(+34.0% YoY; 9M +37.5%)</strong>, Security가 $621.9M(+9.4% YoY)으로 성장을 주도했으며(레거시 Delivery $391.3M, -3.4%), 특히 <strong>2026년 9월 Anthropic에 최대 387,051주 시리즈B 우선주(보통주 전환 시 7,741,020주, 행사가 ~$111.33/주) 워런트</strong>를 부여하는 초대형 클라우드 계약을 체결했습니다(초기 납입 40% + 이후 $3B 증분 약정당 20%씩 최대 +$9B 계약 연계, 1차 공정가치 $149.1M 인식). 이에 힘입어 <strong>총 RPO가 $19.9B</strong>(향후 2년 35%, 3~4년 28% 인식)로 도약했습니다.
+      </div>
+      <div class="narrative-title">⚠️ 워런 버핏의 포렌식 경고등 (CapEx 95% 소진 · 전환사채 $10.1B 레버리지 · 자사주 중단)</div>
+      <div class="narrative-desc">
+        CEO의 강한 확신에도 버핏식 현금흐름 기준에서는 <strong>중대한 자본배분 경고등</strong>이 켜져 있습니다. <strong>① 클라우드 GPU·코로케이션 증설로 9M CapEx($761.5M)+SW($261.2M)=$1,022.8M(전년 $614.8M)이 9M OCF $1,071.8M의 95.4%를 소진해 9M FCF가 $49.0M으로 급감</strong>했고(FCF Yield 1.29%, ROIC 3.41%), <strong>② Q3 자사주 매입을 전면 중단(유통주식 YoY +5.81%)</strong>했습니다. 또한 <strong>③ 9/30 기준 전환사채 $7.64B에 더해 <a href='https://www.sec.gov/Archives/edgar/data/1086222/000119312526458699/d58145d8k.htm' target='_blank'>11/12 Form 8-K</a>로 $2.50B(2028·2031년 만기 1.00%) 전환사채를 추가 발행</strong>해 총 전환사채 액면가가 ~$10.14B에 달하며(현금·단기투자 9/30 기준 $3.52B), Anthropic 워런트(최대 ~5.4% 희석)와 코로케이션 임차료 상승이 수익성을 압박하는 만큼 FCF 턴어라운드 확인 후 접근해야 할 '인프라 전환형 관찰(Watchlist)' 종목입니다.
+      </div>
+      <div class="sec-links">
+        🔗 SEC 원문:
+        <a href='https://www.sec.gov/Archives/edgar/data/1086222/000108622226000100/akam-20260930.htm' target='_blank'>Q3 2026 Form 10-Q (11/6)</a>
+        <a href='https://www.sec.gov/Archives/edgar/data/1086222/000110623226000012/xslF345X06/wk-form4_1794605027.xml' target='_blank'>CEO 11/13 재량 Form 4</a>
+        <a href='https://www.sec.gov/Archives/edgar/data/1086222/000119312526458699/d58145d8k.htm' target='_blank'>11/12 $2.5B 전환사채 8-K</a>
+      </div>
+    </div>
+
+    <!-- Track 1 Table -->
+    <div class="section-title">3. 3대 트랙별 S&amp;P 500 스크리닝 요약 테이블</div>
+
+    <h3 style="font-size:16px; color:#1967d2; margin-top:24px;">[Track 1] 버핏형 해자 + 저평가 조정 + 자사주 소각(Cannibal) 상위 15선</h3>
+    <p style="font-size:13px; color:#5f6368; margin-top:4px;">필터 기준: ROIC ≥ 15.0% · FCF Yield ≥ 4.0% · 52주 고점 낙폭 ≤ -15.0% · YoY 유통주식수 ≤ -1.5% (Strict Cannibal 1위 IT -13.93% · 2위 NVR -8.41%)</p>
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>티커</th>
+            <th>기업명</th>
+            <th>섹터</th>
+            <th>현재가</th>
+            <th>52주 낙폭</th>
+            <th>FCF Yield</th>
+            <th>ROIC</th>
+            <th>주식수 YoY</th>
+            <th>PER</th>
+            <th>공시</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>DPZ</strong></td>
+            <td>Domino&#x27;s</td>
+            <td>Consumer Disc.</td>
+            <td>$363.31</td>
+            <td style="color: #c5221f; font-weight:600;">-17.87%</td>
+            <td style="color: #137333; font-weight:600;">5.32%</td>
+            <td style="color: #1967d2; font-weight:600;">146.33%</td>
+            <td style="color: #137333; font-weight:600;">-3.15%</td>
+            <td>20.01x</td>
+            <td><a href='https://www.sec.gov/Archives/edgar/data/1286681/000128668126000040/dpz-20260906.htm' target='_blank'>10-Q</a></td>
+          </tr>
+          <tr>
+            <td><strong>FICO</strong></td>
+            <td>Fair Isaac</td>
+            <td>Info. Tech</td>
+            <td>$644.11</td>
+            <td style="color: #c5221f; font-weight:600;">-65.35%</td>
+            <td style="color: #137333; font-weight:600;">7.51%</td>
+            <td style="color: #1967d2; font-weight:600;">83.45%</td>
+            <td style="color: #137333; font-weight:600;">-7.62%</td>
+            <td>17.74x</td>
+            <td><a href='https://www.sec.gov/Archives/edgar/data/814547/000081454726000042/fico-20260930.htm' target='_blank'>10-K</a></td>
+          </tr>
+          <tr>
+            <td><strong>GEV</strong></td>
+            <td>GE Vernova</td>
+            <td>Industrials</td>
+            <td>$739.55</td>
+            <td style="color: #c5221f; font-weight:600;">-38.16%</td>
+            <td style="color: #137333; font-weight:600;">8.74%</td>
+            <td style="color: #1967d2; font-weight:600;">90.86%</td>
+            <td style="color: #137333; font-weight:600;">-2.17%</td>
+            <td>19.41x</td>
+            <td><a href='https://www.sec.gov/Archives/edgar/data/1996810/000199681026000163/gev-20260930.htm' target='_blank'>10-Q</a></td>
+          </tr>
+          <tr>
+            <td><strong>BKNG</strong></td>
+            <td>Booking Holdings</td>
+            <td>Consumer Disc.</td>
+            <td>$151.32</td>
+            <td style="color: #c5221f; font-weight:600;">-31.47%</td>
+            <td style="color: #137333; font-weight:600;">8.21%</td>
+            <td style="color: #1967d2; font-weight:600;">71.87%</td>
+            <td style="color: #137333; font-weight:600;">-5.52%</td>
+            <td>16.32x</td>
+            <td><a href='https://www.sec.gov/Archives/edgar/data/1075531/000107553126000045/bkng-20260930.htm' target='_blank'>10-Q</a></td>
+          </tr>
+          <tr>
+            <td><strong>IT</strong></td>
+            <td>Gartner</td>
+            <td>Info. Tech</td>
+            <td>$191.17</td>
+            <td style="color: #c5221f; font-weight:600;">-25.58%</td>
+            <td style="color: #137333; font-weight:600;">10.72%</td>
+            <td style="color: #1967d2; font-weight:600;">29.39%</td>
+            <td style="color: #137333; font-weight:600;">-13.93%</td>
+            <td>13.63x</td>
+            <td><a href='https://www.sec.gov/Archives/edgar/data/749251/000074925126000307/it-20260930.htm' target='_blank'>10-Q</a></td>
+          </tr>
+          <tr>
+            <td><strong>MPC</strong></td>
+            <td>Marathon Petroleum</td>
+            <td>Energy</td>
+            <td>$362.08</td>
+            <td style="color: #c5221f; font-weight:600;">-26.70%</td>
+            <td style="color: #137333; font-weight:600;">21.14%</td>
+            <td style="color: #1967d2; font-weight:600;">27.51%</td>
+            <td style="color: #137333; font-weight:600;">-5.54%</td>
+            <td>7.08x</td>
+            <td><a href='https://www.sec.gov/Archives/edgar/data/1510295/000151029526000071/mpc-20260930.htm' target='_blank'>10-Q</a></td>
+          </tr>
+          <tr>
+            <td><strong>ADBE</strong></td>
+            <td>Adobe Inc.</td>
+            <td>Info. Tech</td>
+            <td>$220.58</td>
+            <td style="color: #c5221f; font-weight:600;">-39.19%</td>
+            <td style="color: #137333; font-weight:600;">12.34%</td>
+            <td style="color: #1967d2; font-weight:600;">41.42%</td>
+            <td style="color: #137333; font-weight:600;">-6.16%</td>
+            <td>12.31x</td>
+            <td><a href='https://www.sec.gov/Archives/edgar/data/796343/000079634326000156/adbe-20260828.htm' target='_blank'>10-Q</a></td>
+          </tr>
+          <tr>
+            <td><strong>VLO</strong></td>
+            <td>Valero Energy</td>
+            <td>Energy</td>
+            <td>$346.19</td>
+            <td style="color: #c5221f; font-weight:600;">-24.99%</td>
+            <td style="color: #137333; font-weight:600;">15.62%</td>
+            <td style="color: #1967d2; font-weight:600;">36.14%</td>
+            <td style="color: #137333; font-weight:600;">-5.77%</td>
+            <td>7.79x</td>
+            <td><a href='https://www.sec.gov/Archives/edgar/data/1035002/000162828026067679/vlo-20260930.htm' target='_blank'>10-Q</a></td>
+          </tr>
+          <tr>
+            <td><strong>DECK</strong></td>
+            <td>Deckers Brands</td>
+            <td>Consumer Disc.</td>
+            <td>$75.75</td>
+            <td style="color: #c5221f; font-weight:600;">-38.06%</td>
+            <td style="color: #137333; font-weight:600;">10.41%</td>
+            <td style="color: #1967d2; font-weight:600;">38.39%</td>
+            <td style="color: #137333; font-weight:600;">-7.40%</td>
+            <td>10.04x</td>
+            <td><a href='https://www.sec.gov/Archives/edgar/data/910521/000162828026068116/deck-20260930.htm' target='_blank'>10-Q</a></td>
+          </tr>
+          <tr>
+            <td><strong>DELL</strong></td>
+            <td>Dell Technologies</td>
+            <td>Info. Tech</td>
+            <td>$341.99</td>
+            <td style="color: #c5221f; font-weight:600;">-42.57%</td>
+            <td style="color: #137333; font-weight:600;">5.30%</td>
+            <td style="color: #1967d2; font-weight:600;">59.06%</td>
+            <td style="color: #137333; font-weight:600;">-4.96%</td>
+            <td>14.39x</td>
+            <td><a href='https://www.sec.gov/Archives/edgar/data/1571996/000157199626000054/dell-20261030.htm' target='_blank'>10-Q</a></td>
+          </tr>
+          <tr>
+            <td><strong>EXPE</strong></td>
+            <td>Expedia Group</td>
+            <td>Consumer Disc.</td>
+            <td>$251.76</td>
+            <td style="color: #c5221f; font-weight:600;">-26.39%</td>
+            <td style="color: #137333; font-weight:600;">12.55%</td>
+            <td style="color: #1967d2; font-weight:600;">33.30%</td>
+            <td style="color: #137333; font-weight:600;">-7.72%</td>
+            <td>14.69x</td>
+            <td><a href='https://www.sec.gov/Archives/edgar/data/1324424/000132442426000062/expe-20260930.htm' target='_blank'>10-Q</a></td>
+          </tr>
+          <tr>
+            <td><strong>LULU</strong></td>
+            <td>Lululemon Athletica</td>
+            <td>Consumer Disc.</td>
+            <td>$96.12</td>
+            <td style="color: #c5221f; font-weight:600;">-57.47%</td>
+            <td style="color: #137333; font-weight:600;">12.16%</td>
+            <td style="color: #1967d2; font-weight:600;">22.84%</td>
+            <td style="color: #137333; font-weight:600;">-5.65%</td>
+            <td>7.88x</td>
+            <td><a href='https://www.sec.gov/Archives/edgar/data/1397187/000139718726000150/lulu-20261101.htm' target='_blank'>10-Q</a></td>
+          </tr>
+          <tr>
+            <td><strong>OTIS</strong></td>
+            <td>Otis Worldwide</td>
+            <td>Industrials</td>
+            <td>$73.54</td>
+            <td style="color: #c5221f; font-weight:600;">-22.23%</td>
+            <td style="color: #137333; font-weight:600;">5.98%</td>
+            <td style="color: #1967d2; font-weight:600;">67.45%</td>
+            <td style="color: #137333; font-weight:600;">-3.11%</td>
+            <td>18.26x</td>
+            <td><a href='https://www.sec.gov/Archives/edgar/data/1781335/000178133526000127/otis-20260930.htm' target='_blank'>10-Q</a></td>
+          </tr>
+          <tr>
+            <td><strong>GDDY</strong></td>
+            <td>GoDaddy</td>
+            <td>Info. Tech</td>
+            <td>$100.40</td>
+            <td style="color: #c5221f; font-weight:600;">-22.24%</td>
+            <td style="color: #137333; font-weight:600;">14.32%</td>
+            <td style="color: #1967d2; font-weight:600;">25.26%</td>
+            <td style="color: #137333; font-weight:600;">-7.36%</td>
+            <td>13.73x</td>
+            <td><a href='https://www.sec.gov/Archives/edgar/data/1609711/000160971126000120/gddy-20260930.htm' target='_blank'>10-Q</a></td>
+          </tr>
+          <tr>
+            <td><strong>INTU</strong></td>
+            <td>Intuit</td>
+            <td>Info. Tech</td>
+            <td>$283.00</td>
+            <td style="color: #c5221f; font-weight:600;">-58.46%</td>
+            <td style="color: #137333; font-weight:600;">12.08%</td>
+            <td style="color: #1967d2; font-weight:600;">18.99%</td>
+            <td style="color: #137333; font-weight:600;">-3.85%</td>
+            <td>16.17x</td>
+            <td><a href='https://www.sec.gov/Archives/edgar/data/896878/000089687826000045/intu-20261031.htm' target='_blank'>10-Q</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size: 12px; color: #5f6368; margin-top: 8px;">*<strong>12/8 신규 공시 체크:</strong> Track 1 #10 <strong>DELL</strong>과 #12 <strong>LULU</strong>($96.12, -57.47%, FCF Yield 12.16%)가 어제(12/8) 최신 Form 10-Q를 제출했으며, #7 <strong>ADBE</strong>($220.58)는 오늘(12/9) 장 마감 후 Q4 FY26 실적을 발표합니다.</p>
+
+    <!-- Track 2 Table -->
+    <h3 style="font-size:16px; color:#137333; margin-top:32px;">[Track 2] 실적 인플렉션 &amp; 수주잔고(RPO) 폭발 + 고ROIC 상위 12선</h3>
+    <p style="font-size:13px; color:#5f6368; margin-top:4px;">필터 기준: 매출 YoY ≥ +15% · 영업이익률 ≥ 15% · 마진 확장 ≥ +200bps · ROIC ≥ 15% · RPO/선수금 급증 동반</p>
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>티커</th>
+            <th>기업명</th>
+            <th>현재가</th>
+            <th>매출 YoY</th>
+            <th>영업이익률</th>
+            <th>마진확장</th>
+            <th>ROIC</th>
+            <th>RPO YoY</th>
+            <th>52주 낙폭</th>
+            <th>공시</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>MU</strong></td>
+            <td>Micron Technology</td>
+            <td>$665.15</td>
+            <td style="color: #137333; font-weight:600;">+345.72%</td>
+            <td>80.37%</td>
+            <td style="color: #137333; font-weight:600;">+5,705bps</td>
+            <td style="color: #1967d2; font-weight:600;">80.18%</td>
+            <td style="color: #137333; font-weight:600;">+189.04%</td>
+            <td style="color: #c5221f;">-47.00%</td>
+            <td><a href='https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm' target='_blank'>10-K</a></td>
+          </tr>
+          <tr>
+            <td><strong>HAS</strong></td>
+            <td>Hasbro</td>
+            <td>$117.08</td>
+            <td style="color: #137333; font-weight:600;">+16.19%</td>
+            <td>22.16%</td>
+            <td style="color: #137333; font-weight:600;">+10,354bps</td>
+            <td style="color: #1967d2; font-weight:600;">25.28%</td>
+            <td style="color: #5f6368; font-weight:600;">-4.72%</td>
+            <td style="color: #c5221f;">-6.05%</td>
+            <td><a href='https://www.sec.gov/Archives/edgar/data/46080/000004608026000065/has-20260927.htm' target='_blank'>10-Q</a></td>
+          </tr>
+          <tr>
+            <td><strong>AVGO</strong></td>
+            <td>Broadcom</td>
+            <td>$312.04</td>
+            <td style="color: #137333; font-weight:600;">+85.50%</td>
+            <td>53.92%</td>
+            <td style="color: #137333; font-weight:600;">+1,701bps</td>
+            <td style="color: #1967d2; font-weight:600;">26.12%</td>
+            <td style="color: #137333; font-weight:600;">+551.64%</td>
+            <td style="color: #c5221f;">-36.96%</td>
+            <td><a href='https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm' target='_blank'>10-Q</a></td>
+          </tr>
+          <tr>
+            <td><strong>PLTR</strong></td>
+            <td>Palantir Technologies</td>
+            <td>$184.42</td>
+            <td style="color: #137333; font-weight:600;">+92.83%</td>
+            <td>47.12%</td>
+            <td style="color: #137333; font-weight:600;">+2,029bps</td>
+            <td style="color: #1967d2; font-weight:600;">40.25%</td>
+            <td style="color: #137333; font-weight:600;">+104.17%</td>
+            <td style="color: #c5221f;">-13.39%</td>
+            <td><a href='https://www.sec.gov/Archives/edgar/data/1321655/000132165526000048/pltr-20260930.htm' target='_blank'>10-Q</a></td>
+          </tr>
+          <tr>
+            <td><strong>BE</strong></td>
+            <td>Bloom Energy</td>
+            <td>$188.74</td>
+            <td style="color: #137333; font-weight:600;">+167.69%</td>
+            <td>17.18%</td>
+            <td style="color: #137333; font-weight:600;">+1,806bps</td>
+            <td style="color: #1967d2; font-weight:600;">15.34%</td>
+            <td style="color: #137333; font-weight:600;">+50.39%</td>
+            <td style="color: #c5221f;">-46.27%</td>
+            <td><a href='https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm' target='_blank'>10-Q</a></td>
+          </tr>
+          <tr>
+            <td><strong>VRT</strong></td>
+            <td>Vertiv</td>
+            <td>$178.85</td>
+            <td style="color: #137333; font-weight:600;">+24.12%</td>
+            <td>19.48%</td>
+            <td style="color: #137333; font-weight:600;">+271bps</td>
+            <td style="color: #1967d2; font-weight:600;">27.24%</td>
+            <td style="color: #137333; font-weight:600;">+189.01%</td>
+            <td style="color: #c5221f;">-52.93%</td>
+            <td><a href='https://www.sec.gov/Archives/edgar/data/1674101/000162828026067893/vrt-20260930.htm' target='_blank'>10-Q</a></td>
+          </tr>
+          <tr>
+            <td><strong>NVDA</strong></td>
+            <td>Nvidia</td>
+            <td>$129.86</td>
+            <td style="color: #137333; font-weight:600;">+105.85%</td>
+            <td>66.24%</td>
+            <td style="color: #137333; font-weight:600;">+539bps</td>
+            <td style="color: #1967d2; font-weight:600;">104.46%</td>
+            <td style="color: #137333; font-weight:600;">+68.42%</td>
+            <td style="color: #c5221f;">-46.64%</td>
+            <td><a href='https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm' target='_blank'>8-K</a></td>
+          </tr>
+          <tr>
+            <td><strong>TER</strong></td>
+            <td>Teradyne</td>
+            <td>$221.44</td>
+            <td style="color: #137333; font-weight:600;">+103.90%</td>
+            <td>32.94%</td>
+            <td style="color: #137333; font-weight:600;">+1,902bps</td>
+            <td style="color: #1967d2; font-weight:600;">41.77%</td>
+            <td style="color: #5f6368; font-weight:600;">-86.01%</td>
+            <td style="color: #c5221f;">-54.61%</td>
+            <td><a href='https://www.sec.gov/Archives/edgar/data/97210/000119312526441091/ter-20260927.htm' target='_blank'>10-Q</a></td>
+          </tr>
+          <tr>
+            <td><strong>FIX</strong></td>
+            <td>Comfort Systems USA</td>
+            <td>$1,137.95</td>
+            <td style="color: #137333; font-weight:600;">+50.26%</td>
+            <td>17.09%</td>
+            <td style="color: #137333; font-weight:600;">+329bps</td>
+            <td style="color: #1967d2; font-weight:600;">51.59%</td>
+            <td style="color: #137333; font-weight:600;">+108.96%</td>
+            <td style="color: #c5221f;">-45.13%</td>
+            <td><a href='https://www.sec.gov/Archives/edgar/data/1035983/000110465926129104/tm2630100d1_8k.htm' target='_blank'>8-K</a></td>
+          </tr>
+          <tr>
+            <td><strong>HOOD</strong></td>
+            <td>Robinhood Markets</td>
+            <td>$69.38</td>
+            <td style="color: #137333; font-weight:600;">+32.25%</td>
+            <td>54.20%</td>
+            <td style="color: #137333; font-weight:600;">+951bps</td>
+            <td style="color: #1967d2; font-weight:600;">18.39%</td>
+            <td style="color: #137333; font-weight:600;">+64.05%</td>
+            <td style="color: #c5221f;">-49.53%</td>
+            <td><a href='https://www.sec.gov/Archives/edgar/data/1783879/000178387926000167/hood-20260930.htm' target='_blank'>10-Q</a></td>
+          </tr>
+          <tr>
+            <td><strong>CAT</strong></td>
+            <td>Caterpillar Inc.</td>
+            <td>$563.40</td>
+            <td style="color: #137333; font-weight:600;">+23.98%</td>
+            <td>20.91%</td>
+            <td style="color: #137333; font-weight:600;">+365bps</td>
+            <td style="color: #1967d2; font-weight:600;">23.19%</td>
+            <td style="color: #137333; font-weight:600;">+123.86%</td>
+            <td style="color: #c5221f;">-47.52%</td>
+            <td><a href='https://www.sec.gov/Archives/edgar/data/18230/000001823026000057/cat-20260930.htm' target='_blank'>10-Q</a></td>
+          </tr>
+          <tr>
+            <td><strong>RDDT</strong></td>
+            <td>Reddit</td>
+            <td>$96.70</td>
+            <td style="color: #137333; font-weight:600;">+61.10%</td>
+            <td>28.79%</td>
+            <td style="color: #137333; font-weight:600;">+1,524bps</td>
+            <td style="color: #1967d2; font-weight:600;">31.82%</td>
+            <td style="color: #5f6368; font-weight:600;">-52.74%</td>
+            <td style="color: #c5221f;">-63.30%</td>
+            <td><a href='https://www.sec.gov/Archives/edgar/data/1713445/000171344526000116/rddt-20260930.htm' target='_blank'>10-Q</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size: 12px; color: #5f6368; margin-top: 8px;">*<strong>오늘(12/9) 빅이벤트 D-Day:</strong> Track 2 #1 <strong>MU</strong>($665.15, -47.00%)는 오늘 CHIPS Act 2년 자사주 매입 락업이 공식 만료($35.16B 바이백 한도 해금)되며, #3 <strong>AVGO</strong>($312.04, -36.96%)는 오늘 장 마감 후 Q4 FY26 실적 및 AI 가속기 가이던스(10/27 8-K SPV 보증 포함)를 발표합니다.</p>
+
+    <!-- Track 3 Table -->
+    <h3 style="font-size:16px; color:#b06000; margin-top:32px;">[Track 3] 내부자 &amp; 슈퍼인베스터 장내 직접 매수 (Form 4 Code P)</h3>
+    <p style="font-size:13px; color:#5f6368; margin-top:4px;">최근 30일 이내 S&amp;P 500 내부자 장내 직접 매수(Code P) 발생 기업 × 펀더멘털 교차 검증 (매수금액 순 상위 12선, 총 23개사 포착)</p>
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>티커</th>
+            <th>기업명</th>
+            <th>매수 주체</th>
+            <th>매수 금액</th>
+            <th>현재가</th>
+            <th>52주 낙폭</th>
+            <th>ROIC</th>
+            <th>FCF Yield</th>
+            <th>공시</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>PLTR</strong></td>
+            <td>Palantir Technologies</td>
+            <td>Thiel Peter (Dir, 10b5-1)</td>
+            <td style="color: #137333; font-weight:600;">$122.25M</td>
+            <td>$184.42</td>
+            <td style="color: #c5221f; font-weight:600;">-13.39%</td>
+            <td style="color: #1967d2; font-weight:600;">40.25%</td>
+            <td style="color: #5f6368; font-weight:600;">0.91%</td>
+            <td><a href='https://www.sec.gov/Archives/edgar/data/1321655/000121106026000012/xslF345X06/form4-11252026_011156.xml' target='_blank'>4</a></td>
+          </tr>
+          <tr>
+            <td><strong>COHR</strong></td>
+            <td>Coherent Corp.</td>
+            <td>Pagliuca Stephen G 외 2인 (재량)</td>
+            <td style="color: #137333; font-weight:600;">$53.29M</td>
+            <td>$230.50</td>
+            <td style="color: #c5221f; font-weight:600;">-47.61%</td>
+            <td style="color: #5f6368; font-weight:600;">7.05%</td>
+            <td style="color: #c5221f; font-weight:600;">-4.04%</td>
+            <td><a href='https://www.sec.gov/Archives/edgar/data/820318/000089914026001416/xslF345X06/form4.xml' target='_blank'>4</a></td>
+          </tr>
+          <tr>
+            <td><strong>HOOD</strong></td>
+            <td>Robinhood Markets</td>
+            <td>Malka Meyer (Dir, 재량)</td>
+            <td style="color: #137333; font-weight:600;">$15.00M</td>
+            <td>$69.38</td>
+            <td style="color: #c5221f; font-weight:600;">-49.53%</td>
+            <td style="color: #1967d2; font-weight:600;">18.39%</td>
+            <td style="color: #c5221f; font-weight:600;">-4.33%</td>
+            <td><a href='https://www.sec.gov/Archives/edgar/data/1783879/000110465926132872/xslF345X06/tm2630846-1_4seq1.xml' target='_blank'>4</a></td>
+          </tr>
+          <tr>
+            <td><strong>AKAM</strong></td>
+            <td>Akamai Technologies</td>
+            <td>Leighton F Thomson (CEO, 재량)</td>
+            <td style="color: #137333; font-weight:600;">$2.55M</td>
+            <td>$113.62</td>
+            <td style="color: #c5221f; font-weight:600;">-31.33%</td>
+            <td style="color: #5f6368; font-weight:600;">3.41%</td>
+            <td style="color: #5f6368; font-weight:600;">1.29%</td>
+            <td><a href='https://www.sec.gov/Archives/edgar/data/1086222/000110623226000012/xslF345X06/wk-form4_1794605027.xml' target='_blank'>4</a></td>
+          </tr>
+          <tr>
+            <td><strong>SKYD</strong></td>
+            <td>Skydance</td>
+            <td>Cardinale Gerald J. 외 3건</td>
+            <td style="color: #137333; font-weight:600;">$2.35M</td>
+            <td>$6.52</td>
+            <td style="color: #c5221f; font-weight:600;">-56.48%</td>
+            <td style="color: #c5221f; font-weight:600;">-1.08%</td>
+            <td style="color: #5f6368; font-weight:600;">1.48%</td>
+            <td><a href='https://www.sec.gov/Archives/edgar/data/2041610/000089534526000510/xslF345X06/form4.xml' target='_blank'>4</a></td>
+          </tr>
+          <tr>
+            <td><strong>BG</strong></td>
+            <td>Bunge Global</td>
+            <td>Mahoney Christopher 외 2건</td>
+            <td style="color: #137333; font-weight:600;">$1.83M</td>
+            <td>$88.39</td>
+            <td style="color: #c5221f; font-weight:600;">-34.46%</td>
+            <td style="color: #5f6368; font-weight:600;">4.37%</td>
+            <td style="color: #c5221f; font-weight:600;">-15.52%</td>
+            <td><a href='https://www.sec.gov/Archives/edgar/data/1996862/000162828026076221/xslF345X06/wk-form4_1796073011.xml' target='_blank'>4</a></td>
+          </tr>
+          <tr>
+            <td><strong>WMB</strong></td>
+            <td>Williams Companies</td>
+            <td>Turner Robb E 외 1건</td>
+            <td style="color: #137333; font-weight:600;">$1.63M</td>
+            <td>$73.53</td>
+            <td style="color: #c5221f; font-weight:600;">-8.17%</td>
+            <td style="color: #5f6368; font-weight:600;">7.31%</td>
+            <td style="color: #c5221f; font-weight:600;">-1.83%</td>
+            <td><a href='https://www.sec.gov/Archives/edgar/data/107263/000140544426000010/xslF345X06/wk-form4_1795624792.xml' target='_blank'>4</a></td>
+          </tr>
+          <tr>
+            <td><strong>ROK</strong></td>
+            <td>Rockwell Automation</td>
+            <td>Moret Blake D. (CEO, 재량)</td>
+            <td style="color: #137333; font-weight:600;">$1.55M</td>
+            <td>$394.23</td>
+            <td style="color: #c5221f; font-weight:600;">-20.74%</td>
+            <td style="color: #1967d2; font-weight:600;">21.63%</td>
+            <td style="color: #5f6368; font-weight:600;">3.93%</td>
+            <td><a href='https://www.sec.gov/Archives/edgar/data/1024478/000151515426000003/xslF345X06/wk-form4_1794264488.xml' target='_blank'>4</a></td>
+          </tr>
+          <tr>
+            <td><strong>HSIC</strong></td>
+            <td>Henry Schein</td>
+            <td>Daniel William K (Dir·KKR, 재량)</td>
+            <td style="color: #137333; font-weight:600;">$0.83M</td>
+            <td>$85.98</td>
+            <td style="color: #c5221f; font-weight:600;">-6.73%</td>
+            <td style="color: #5f6368; font-weight:600;">7.25%</td>
+            <td style="color: #137333; font-weight:600;">5.88%</td>
+            <td><a href='https://www.sec.gov/Archives/edgar/data/1000228/000119312526488362/xslF345X06/ownership.xml' target='_blank'>4</a></td>
+          </tr>
+          <tr>
+            <td><strong>ETN</strong></td>
+            <td>Eaton Corporation</td>
+            <td>Trabacchin Andrea 외 3건 (재량)</td>
+            <td style="color: #137333; font-weight:600;">$0.77M</td>
+            <td>$329.02</td>
+            <td style="color: #c5221f; font-weight:600;">-31.17%</td>
+            <td style="color: #5f6368; font-weight:600;">11.51%</td>
+            <td style="color: #5f6368; font-weight:600;">2.97%</td>
+            <td><a href='https://www.sec.gov/Archives/edgar/data/1551182/000110465926132815/xslF345X06/tm2630844-1_4seq1.xml' target='_blank'>4</a></td>
+          </tr>
+          <tr>
+            <td><strong>ADM</strong></td>
+            <td>Archer Daniels Midland</td>
+            <td>McAtee David R II (Dir)</td>
+            <td style="color: #137333; font-weight:600;">$0.68M</td>
+            <td>$64.34</td>
+            <td style="color: #c5221f; font-weight:600;">-27.50%</td>
+            <td style="color: #5f6368; font-weight:600;">7.95%</td>
+            <td style="color: #5f6368; font-weight:600;">1.13%</td>
+            <td><a href='https://www.sec.gov/Archives/edgar/data/7084/000122520826008783/xslF345X06/doc4.xml' target='_blank'>4</a></td>
+          </tr>
+          <tr>
+            <td><strong>PLD</strong></td>
+            <td>Prologis</td>
+            <td>Kelly Alfred F Jr (Dir)</td>
+            <td style="color: #137333; font-weight:600;">$0.59M</td>
+            <td>$128.08</td>
+            <td style="color: #c5221f; font-weight:600;">-16.48%</td>
+            <td style="color: #5f6368; font-weight:600;">4.77%</td>
+            <td style="color: #5f6368; font-weight:600;">3.75%</td>
+            <td><a href='https://www.sec.gov/Archives/edgar/data/1045609/000119312526468660/xslF345X06/ownership.xml' target='_blank'>4</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+  </div>
+  <div class="footer">
+    S&amp;P 500 Buffett Alpha Scanner v2.1 | 데이터 소스: SEC EDGAR XBRL (10-K, 10-Q, 8-K, Form 4), OpenInsider (Code P), TradingView Screener<br>
+    본 리포트는 정량 스크리닝 및 공시 원문 기반의 리서치 자료이며 투자 판단의 최종 책임은 투자자 본인에게 있습니다.
+  </div>
+</div>
+</body>
+</html>

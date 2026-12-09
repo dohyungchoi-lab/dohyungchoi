@@ -40,6 +40,26 @@ window.DAILY_BRIEFINGS = [
     "html_path": "assets/briefings/frontier-tech/2026-12-09.html"
   },
   {
+    "id": "buffett-alpha-2026-12-09",
+    "stream": "buffett-alpha",
+    "stream_label_kr": "S&P 500 버핏 알파 스캐너",
+    "stream_label_en": "S&P 500 Buffett Alpha Scanner",
+    "stream_full_kr": "S&P 500 워런 버핏 알파 & 신규 종목 발굴 스캐너",
+    "stream_full_en": "S&P 500 Warren Buffett Alpha & Stock Discovery Scanner",
+    "date": "2026-12-09",
+    "title": "[S&P 500 Buffett Alpha] 워런 버핏형 해자·자사주소각·수주폭발 종목 발굴 리포트",
+    "summary": "[Track 1: 12/8 신규 10-Q RPO $174B 폭발 × -65% 통행료 해자 낙폭 × 오늘(12/9) 실적 시험대] 델(DELL)·FICO·어도비(ADBE): 어제(12/8) Q3 FY27 10-Q 를 신규 공시한 DELL ($341.99, -42.57%)은 ISG 매출 +197.5% YoY($41.97B)· RPO ~$174B (12개월 내 83% 인식)와 9M $9.80B 자사주 소각(-4.96% YoY, 잔여한도 ~$29.0B) 을 입증했으나 재고 급증($29.44B)을 함께 점...",
+    "tags": [
+      "FICO",
+      "MU",
+      "AVGO",
+      "VRT",
+      "IT",
+      "BKNG"
+    ],
+    "html_path": "assets/briefings/buffett-alpha/2026-12-09.html"
+  },
+  {
     "id": "market-report-2026-12-08",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
