@@ -20,6 +20,26 @@ window.DAILY_BRIEFINGS = [
     "html_path": "assets/briefings/market-report/2026-12-10.html"
   },
   {
+    "id": "buffett-alpha-2026-12-10",
+    "stream": "buffett-alpha",
+    "stream_label_kr": "S&P 500 버핏 알파 스캐너",
+    "stream_label_en": "S&P 500 Buffett Alpha Scanner",
+    "stream_full_kr": "S&P 500 워런 버핏 알파 & 신규 종목 발굴 스캐너",
+    "stream_full_en": "S&P 500 Warren Buffett Alpha & Stock Discovery Scanner",
+    "date": "2026-12-10",
+    "title": "[S&P 500 Buffett Alpha] 워런 버핏형 해자·자사주소각·수주폭발 종목 발굴 리포트",
+    "summary": "[12/9 신규 공시 충격파 × -45% 해자 디레이팅] 엔비디아(NVDA)·브로드컴(AVGO)·어도비(ADBE): 어제(12/9) 지연 제출된 NVDA ($132.82, -45.42%, ROIC 104.46%, PER 14.27x)의 Q3 FY27 10-Q · 8-K 에서 데이터센터 매출 +110% YoY($107.6B)·9M $62.1B 자사주 소각과 함께 젠슨 황 CEO 11/11 사임·복귀(FY28까지 연봉 $1) 및 내부회계 '중요한 취약점'·수출통제 조사 가 공식화됐습니다. 반면 어제 ...",
+    "tags": [
+      "NVDA",
+      "AVGO",
+      "IT",
+      "MU",
+      "FICO",
+      "BKNG"
+    ],
+    "html_path": "assets/briefings/buffett-alpha/2026-12-10.html"
+  },
+  {
     "id": "market-report-2026-12-09",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
