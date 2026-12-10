@@ -1,5 +1,25 @@
 window.DAILY_BRIEFINGS = [
   {
+    "id": "market-report-2026-12-10",
+    "stream": "market-report",
+    "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
+    "stream_label_en": "Global Tech & Superinvestor Pulse",
+    "stream_full_kr": "글로벌 테크 & 슈퍼인베스터 데일리 동향 리포트",
+    "stream_full_en": "Global Tech & Superinvestor Daily Trend Report",
+    "date": "2026-12-10",
+    "title": "글로벌 빅테크 & 슈퍼인베스터 데일리 마켓 리포트",
+    "summary": "FOMC 25bp 인상·2027 점도표(4.6%) 소화 속 V자 보합 마감 · NVDA 10-Q 공식 제출(+2.3%) · AVGO 장후 +4.2% 서프라이즈 · MSFT(-4.5%) EU DMA 쇼크 매파적 FOMC 점도표(2027년 4.6%·2회 이상 인상 시사) 소화 속 증시 V자 보합 & 10년물 4.936% 하락 : 12/9 FOMC는 만장일치(12-0)로 기준금리를 4.00~4.25%(+25bp) 로 인상하고 2027년 Core PCE 전망을 2.7%, GDP 전망(2026년 2.9%·...",
+    "tags": [
+      "NVDA",
+      "AVGO",
+      "MSFT",
+      "PLTR",
+      "GOOGL",
+      "AAPL"
+    ],
+    "html_path": "assets/briefings/market-report/2026-12-10.html"
+  },
+  {
     "id": "market-report-2026-12-09",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
