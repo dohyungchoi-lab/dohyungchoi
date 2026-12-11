@@ -40,6 +40,26 @@ window.DAILY_BRIEFINGS = [
     "html_path": "assets/briefings/frontier-tech/2026-12-11.html"
   },
   {
+    "id": "buffett-alpha-2026-12-11",
+    "stream": "buffett-alpha",
+    "stream_label_kr": "S&P 500 버핏 알파 스캐너",
+    "stream_label_en": "S&P 500 Buffett Alpha Scanner",
+    "stream_full_kr": "S&P 500 워런 버핏 알파 & 신규 종목 발굴 스캐너",
+    "stream_full_en": "S&P 500 Warren Buffett Alpha & Stock Discovery Scanner",
+    "date": "2026-12-11",
+    "title": "[S&P 500 Buffett Alpha] 워런 버핏형 해자·자사주소각·수주폭발 종목 발굴 리포트",
+    "summary": "[Track 1: 전력·그리드 RPO $196.7B vs M&A 차익 포렌식 × AMP 18.1% FCFY × 12/8 LULU 관세환급 착시] GEV·AMP·LULU: -42.16% 급락한 GEV ($691.76)는 Q3 10-Q 상 9M 순이익에 Prolec GE 비현금 M&A 차익($4.46B)이 섞였으나, 실제 9M FCF가 $15.31B(계약부채 +$19.51B)·RPO $196.7B·순현금 +$14.0B 으로 검증됐습니다. Track 1 Top 10에 신규 진입한 AMP ($475.03...",
+    "tags": [
+      "FIX",
+      "CAT",
+      "PLTR",
+      "IT",
+      "FICO",
+      "BKNG"
+    ],
+    "html_path": "assets/briefings/buffett-alpha/2026-12-11.html"
+  },
+  {
     "id": "market-report-2026-12-10",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
