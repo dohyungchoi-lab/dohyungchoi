@@ -20,6 +20,26 @@ window.DAILY_BRIEFINGS = [
     "html_path": "assets/briefings/market-report/2026-12-11.html"
   },
   {
+    "id": "frontier-tech-2026-12-11",
+    "stream": "frontier-tech",
+    "stream_label_kr": "빅테크 & 4대 미래기술 (유튜버 10인)",
+    "stream_label_en": "Big Tech & 4 Frontier Techs (Top 10 Creators)",
+    "stream_full_kr": "글로벌 빅테크 & 4대 미래기술 데일리 브리핑 (한·미 Top 10 테크 유튜버 인사이트 에디션)",
+    "stream_full_en": "Global Big Tech & 4 Frontier Technologies Daily Briefing (US/KR Top 10 Creators Edition)",
+    "date": "2026-12-11",
+    "title": "🔭 [글로벌 테크 × 한·미 유튜버 10인 인사이트] 빅테크·반도체 & 4대 미래기술 데일리 브리핑",
+    "summary": "12월 10일 뉴욕 증시는 연준 25bp 금리인상(4.00~4.25%)·11월 CPI(+3.7%) 에 더해 엔비디아 후원 네오클라우드 Nscale의 앤트로픽 $45B 데이터센터 착공 중단 이 겹치며 나스닥(-3.03%)·NVDA(-5.46%) 이 동반 급락했습니다. 젠슨 황 CEO는 미 하원 정보위 비공개 청문회 서 해외 클라우드용 완제품 직접 소유·위치 추적 개편을 선언했고, 반면 브로드컴(AVGO) 은 AI 매출 +245%($22.3B)·2027년 AI $125B 가이던스 상향으로 +1.99%...",
+    "tags": [
+      "NVDA",
+      "AVGO",
+      "MSFT",
+      "GOOGL",
+      "META",
+      "AMZN"
+    ],
+    "html_path": "assets/briefings/frontier-tech/2026-12-11.html"
+  },
+  {
     "id": "market-report-2026-12-10",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
