@@ -1,5 +1,25 @@
 window.DAILY_BRIEFINGS = [
   {
+    "id": "market-report-2026-12-11",
+    "stream": "market-report",
+    "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
+    "stream_label_en": "Global Tech & Superinvestor Pulse",
+    "stream_full_kr": "글로벌 테크 & 슈퍼인베스터 데일리 동향 리포트",
+    "stream_full_en": "Global Tech & Superinvestor Daily Trend Report",
+    "date": "2026-12-11",
+    "title": "글로벌 빅테크 & 슈퍼인베스터 데일리 마켓 리포트",
+    "summary": "Nscale $45B 데이터센터 중단 + 11월 CPI 3.7%에 3대 지수 약 -3% 급락 · 젠슨 황 하원 정보위 청문회(해외 칩 소유권 유지 모델) · AVGO(+2.0%) · COST 어닝 비트 Nscale $45B Anthropic 데이터센터 공사 중단('AI 부채 균열') + 11월 CPI 3.7% 고착화가 촉발한 -3% 투매 : Nvidia가 투자한 네오클라우드 Nscale 이 자금조달 난항으로 웨스트버지니아 $450억 Monarch 캠퍼스 공사를 멈추고 IPO를 2027년으로 미루자...",
+    "tags": [
+      "AVGO",
+      "NVDA",
+      "GOOGL",
+      "PLTR",
+      "AAPL",
+      "CAT"
+    ],
+    "html_path": "assets/briefings/market-report/2026-12-11.html"
+  },
+  {
     "id": "market-report-2026-12-10",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
