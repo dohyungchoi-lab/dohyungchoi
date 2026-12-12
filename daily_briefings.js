@@ -1,5 +1,25 @@
 window.DAILY_BRIEFINGS = [
   {
+    "id": "market-report-2026-12-12",
+    "stream": "market-report",
+    "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
+    "stream_label_en": "Global Tech & Superinvestor Pulse",
+    "stream_full_kr": "글로벌 테크 & 슈퍼인베스터 데일리 동향 리포트",
+    "stream_full_en": "Global Tech & Superinvestor Daily Trend Report",
+    "date": "2026-12-12",
+    "title": "글로벌 빅테크 & 슈퍼인베스터 데일리 마켓 리포트",
+    "summary": "AVGO(+8.72%)·META(+5.85%) 나스닥 반등 견인 vs GOOGL(-1.6%)·PLTR(-1.66%) 조정 · NY Fed 단기국채 매입(RMP) 재개 · 유가 ~6% 급락 AVGO(+8.72%)·META(+5.85%)가 이끈 나스닥(+1.09%) 분리 반등과 유가 -5.75% 급락에 따른 인플레 숨고르기 : 전일 Nscale 쇼크와 CPI 충격으로 급락했던 증시는 Broadcom의 FY27 AI 매출 가이던스($1,250억) 상향 랠리와 WTI 유가 $77.20(-5.75%) 급락...",
+    "tags": [
+      "AVGO",
+      "META",
+      "GOOGL",
+      "PLTR",
+      "NVDA",
+      "AAPL"
+    ],
+    "html_path": "assets/briefings/market-report/2026-12-12.html"
+  },
+  {
     "id": "market-report-2026-12-11",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
