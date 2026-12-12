@@ -20,6 +20,26 @@ window.DAILY_BRIEFINGS = [
     "html_path": "assets/briefings/market-report/2026-12-12.html"
   },
   {
+    "id": "frontier-tech-2026-12-12",
+    "stream": "frontier-tech",
+    "stream_label_kr": "빅테크 & 4대 미래기술 (유튜버 10인)",
+    "stream_label_en": "Big Tech & 4 Frontier Techs (Top 10 Creators)",
+    "stream_full_kr": "글로벌 빅테크 & 4대 미래기술 데일리 브리핑 (한·미 Top 10 테크 유튜버 인사이트 에디션)",
+    "stream_full_en": "Global Big Tech & 4 Frontier Technologies Daily Briefing (US/KR Top 10 Creators Edition)",
+    "date": "2026-12-12",
+    "title": "🔭 [글로벌 테크 × 한·미 유튜버 10인 인사이트] 빅테크·반도체 & 4대 미래기술 데일리 브리핑",
+    "summary": "12월 11일 한국( 코스피 -5.36% 매도 사이드카 · 하닉 -8.12% · 삼전 -5.89% )과 일본( 닛케이 -3.76% · 어드반테스트 -5.61% · TEL -4.15% )은 전날 미국발 금리·Nscale 충격을 뒤늦게 맞으며 급락했습니다. 그러나 이어진 12/11 미국 본장에서는 브로드컴(AVGO +8.72% · $350.80) 의 FY27 AI $125B 가이던스 랠리와 마이크론(MU +6.62% · $756.75)의 세계 최초 1γ 차량·피지컬AI용 LPDDR6 샘플 출하 가 나...",
+    "tags": [
+      "AVGO",
+      "MU",
+      "META",
+      "NVDA",
+      "TSM",
+      "AMZN"
+    ],
+    "html_path": "assets/briefings/frontier-tech/2026-12-12.html"
+  },
+  {
     "id": "market-report-2026-12-11",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
