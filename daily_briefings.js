@@ -1,5 +1,25 @@
 window.DAILY_BRIEFINGS = [
   {
+    "id": "market-report-2026-12-14",
+    "stream": "market-report",
+    "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
+    "stream_label_en": "Global Tech & Superinvestor Pulse",
+    "stream_full_kr": "글로벌 테크 & 슈퍼인베스터 데일리 동향 리포트",
+    "stream_full_en": "Global Tech & Superinvestor Daily Trend Report",
+    "date": "2026-12-14",
+    "title": "글로벌 빅테크 & 슈퍼인베스터 데일리 마켓 리포트",
+    "summary": "미 지수선물 반등 출발(+0.3~0.5%) · 오늘 NY Fed RMP($224억 T-Bill) 및 GOOGL 배당($0.22) · ORCL 장후 실적 분수령 · PLTR×Thinking Machines Lab 해자 강화 미 지수선물 반등 출발(+0.3~0.5%) & 오늘(12/14) NY Fed RMP($224억 T-Bill 매입) 가동 : 지난주 FOMC의 25bp 금리인상(4.00~4.25%)과 매파적 점도표 여파로 2주 연속 하락(S&P -3.2%·나스닥 -2.5%·다우 -3.5%)했던 미...",
+    "tags": [
+      "GOOGL",
+      "PLTR",
+      "AVGO",
+      "META",
+      "AAPL",
+      "NVDA"
+    ],
+    "html_path": "assets/briefings/market-report/2026-12-14.html"
+  },
+  {
     "id": "market-report-2026-12-12",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
