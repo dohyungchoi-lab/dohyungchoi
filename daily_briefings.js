@@ -40,6 +40,26 @@ window.DAILY_BRIEFINGS = [
     "html_path": "assets/briefings/frontier-tech/2026-12-15.html"
   },
   {
+    "id": "buffett-alpha-2026-12-15",
+    "stream": "buffett-alpha",
+    "stream_label_kr": "S&P 500 버핏 알파 스캐너",
+    "stream_label_en": "S&P 500 Buffett Alpha Scanner",
+    "stream_full_kr": "S&P 500 워런 버핏 알파 & 신규 종목 발굴 스캐너",
+    "stream_full_en": "S&P 500 Warren Buffett Alpha & Stock Discovery Scanner",
+    "date": "2026-12-15",
+    "title": "[S&P 500 Buffett Alpha] 워런 버핏형 해자·자사주소각·수주폭발 종목 발굴 리포트",
+    "summary": "[Track 1: GEV Track 1 #3 신규 진입($196.7B RPO·$20B 바이백) × IT -13.93% 소각 1위 × BKNG FTC 일회성 착시] 오늘 스캔에서 GE Vernova(GEV) ($703.58, -41.17%)가 FCF Yield 9.19%·ROIC 90.86%로 Track 1 #3에 신규 진입했으며, Q3 10-Q 상 Prolec GE 인수를 제외한 순수 유기적 매출 +18% YoY 와 계약부채 +$19.5B 유입(9M OCF $16.74B, $20B 바이백 한도)이...",
+    "tags": [
+      "IT",
+      "BKNG",
+      "NVDA",
+      "FICO",
+      "MU",
+      "AVGO"
+    ],
+    "html_path": "assets/briefings/buffett-alpha/2026-12-15.html"
+  },
+  {
     "id": "market-report-2026-12-14",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
