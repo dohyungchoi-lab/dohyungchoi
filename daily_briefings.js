@@ -1,5 +1,25 @@
 window.DAILY_BRIEFINGS = [
   {
+    "id": "market-report-2026-12-15",
+    "stream": "market-report",
+    "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
+    "stream_label_en": "Global Tech & Superinvestor Pulse",
+    "stream_full_kr": "글로벌 테크 & 슈퍼인베스터 데일리 동향 리포트",
+    "stream_full_en": "Global Tech & Superinvestor Daily Trend Report",
+    "date": "2026-12-15",
+    "title": "글로벌 빅테크 & 슈퍼인베스터 데일리 마켓 리포트",
+    "summary": "S&P 500 7,000선 하회(-1.15%) 속 ORCL 장후 어닝 서프라이즈(+38% YoY · RPO $6,380억) · GOOGL($271.77)·PLTR($179.79) 방어력 · 버핏 유언장 공개 AI 인프라 자금조달 경계감에 S&P 7,000선 하회(-1.15%) vs 장후 Oracle(ORCL) 매출 +38% 서프라이즈 : 12/14 미 증시는 장 초반 반등을 지키지 못하고 Anthropic 연계 데이터센터(Nscale) 공사 중단·IREN 조달 공백 보도와 은행주(JPM -3%·B...",
+    "tags": [
+      "GOOGL",
+      "PLTR",
+      "NVDA",
+      "META",
+      "AAPL",
+      "MSFT"
+    ],
+    "html_path": "assets/briefings/market-report/2026-12-15.html"
+  },
+  {
     "id": "market-report-2026-12-14",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
@@ -18,6 +38,26 @@ window.DAILY_BRIEFINGS = [
       "NVDA"
     ],
     "html_path": "assets/briefings/market-report/2026-12-14.html"
+  },
+  {
+    "id": "buffett-alpha-2026-12-14",
+    "stream": "buffett-alpha",
+    "stream_label_kr": "S&P 500 버핏 알파 스캐너",
+    "stream_label_en": "S&P 500 Buffett Alpha Scanner",
+    "stream_full_kr": "S&P 500 워런 버핏 알파 & 신규 종목 발굴 스캐너",
+    "stream_full_en": "S&P 500 Warren Buffett Alpha & Stock Discovery Scanner",
+    "date": "2026-12-14",
+    "title": "[S&P 500 Buffett Alpha] 워런 버핏형 해자·자사주소각·수주폭발 종목 발굴 리포트",
+    "summary": "[Track 1: GEV Top 3 신규 진입(-42.7% 낙폭·$196.7B RPO) × IT 소각률 1위(-13.93%) 포렌식 검증] 오늘 스캔에서 GEV ($684.93, -42.73%, FCFY 9.44%, 바이백 한도 $20B 증액)가 Track 1 3위로 신규 진입했으나, 10/28 Q3 10-Q Note 19 원문 검증 결과 9M 순이익 $6.69B 중 $3.99B는 Prolec GE 잔여지분 인수에 따른 일회성 공정가치 재측정이익 이며 9M OCF $16.74B 역시 선수금 급증(...",
+    "tags": [
+      "IT",
+      "MU",
+      "FIX",
+      "FICO",
+      "BKNG",
+      "AVGO"
+    ],
+    "html_path": "assets/briefings/buffett-alpha/2026-12-14.html"
   },
   {
     "id": "market-report-2026-12-12",
