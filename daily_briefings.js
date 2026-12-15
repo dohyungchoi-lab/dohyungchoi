@@ -20,6 +20,26 @@ window.DAILY_BRIEFINGS = [
     "html_path": "assets/briefings/market-report/2026-12-15.html"
   },
   {
+    "id": "frontier-tech-2026-12-15",
+    "stream": "frontier-tech",
+    "stream_label_kr": "빅테크 & 4대 미래기술 (유튜버 10인)",
+    "stream_label_en": "Big Tech & 4 Frontier Techs (Top 10 Creators)",
+    "stream_full_kr": "글로벌 빅테크 & 4대 미래기술 데일리 브리핑 (한·미 Top 10 테크 유튜버 인사이트 에디션)",
+    "stream_full_en": "Global Big Tech & 4 Frontier Technologies Daily Briefing (US/KR Top 10 Creators Edition)",
+    "date": "2026-12-15",
+    "title": "🔭 [글로벌 테크 × 한·미 유튜버 10인 인사이트] 빅테크·반도체 & 4대 미래기술 데일리 브리핑",
+    "summary": "12월 14일 미국 본장은 AI 데이터센터 자금조달 경계감과 수출통제 여파로 나스닥(-1.18%)·S&P 500(-1.15%) 이 하락 마감했습니다. 젠슨 황 CEO의 의회 비공개 증언 이후 엔비디아(NVDA -3.07%)는 차세대 '베라 루빈'의 네오클라우드 직접 매각을 중단하고 리스(임대) 모델로 전환 한다고 밝혔고, 반면 맞춤형 칩 강자 브로드컴(AVGO +4.00% · $364.84) 과 FSD 중국 구독 확장·로드맵 재편에 나선 테슬라(TSLA +4.24% · $363.99) 는 강세를 ...",
+    "tags": [
+      "NVDA",
+      "AVGO",
+      "TSLA",
+      "MU",
+      "GOOGL",
+      "AMZN"
+    ],
+    "html_path": "assets/briefings/frontier-tech/2026-12-15.html"
+  },
+  {
     "id": "market-report-2026-12-14",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
