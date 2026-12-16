@@ -1,5 +1,25 @@
 window.DAILY_BRIEFINGS = [
   {
+    "id": "market-report-2026-12-16",
+    "stream": "market-report",
+    "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
+    "stream_label_en": "Global Tech & Superinvestor Pulse",
+    "stream_full_kr": "글로벌 테크 & 슈퍼인베스터 데일리 동향 리포트",
+    "stream_full_en": "Global Tech & Superinvestor Daily Trend Report",
+    "date": "2026-12-16",
+    "title": "글로벌 빅테크 & 슈퍼인베스터 데일리 마켓 리포트",
+    "summary": "11월 근원 PPI(+0.4% MoM) 쇼크에 다우 -786pt · NVDA 중국 칩 출하 중단(-3.59%) vs ORCL +9.86%·PLTR +1.78%·AVGO +0.53% · 시타델 $35억 수익 환원 11월 근원 PPI(+0.4% MoM) 쇼크에 다우 -786pt(-1.62%)·S&P 6,893(-1.30%) 하락 — ORCL +9.86% 급등 빛바래 : Oracle(ORCL $108.32, +9.86%)의 Q2 FY27 어닝 서프라이즈로 장초반 반등을 시도했으나, 11월 생산자물가(헤...",
+    "tags": [
+      "NVDA",
+      "PLTR",
+      "AVGO",
+      "GOOGL",
+      "AAPL",
+      "MSFT"
+    ],
+    "html_path": "assets/briefings/market-report/2026-12-16.html"
+  },
+  {
     "id": "market-report-2026-12-15",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
