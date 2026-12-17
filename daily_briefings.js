@@ -1,5 +1,25 @@
 window.DAILY_BRIEFINGS = [
   {
+    "id": "market-report-2026-12-17",
+    "stream": "market-report",
+    "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
+    "stream_label_en": "Global Tech & Superinvestor Pulse",
+    "stream_full_kr": "글로벌 테크 & 슈퍼인베스터 데일리 동향 리포트",
+    "stream_full_en": "Global Tech & Superinvestor Daily Trend Report",
+    "date": "2026-12-17",
+    "title": "글로벌 빅테크 & 슈퍼인베스터 데일리 마켓 리포트",
+    "summary": "G20 미·중 AI 칩 협력 시그널에 나스닥 +1.48%·NVDA +3.40% 반등 · Apple-Micron $85억 메모리 동맹(MU +7.88%) · Google MIT 양자계약 · 10Y 4.90% 상승 마이애미 G20 미·중 AI 칩 협력 발언에 나스닥(+1.48%)·S&P 500(6,974.08, +1.17%) 반등 : 마이애미 G20 정상회의 만찬에서 트럼프 대통령이 시진핑 주석에게 AI 컴퓨팅 칩 수출 확대 및 AI 가드레일 협력을 시사했다는 보도가 전해지며, 장중 52주 신저가($...",
+    "tags": [
+      "NVDA",
+      "MU",
+      "AVGO",
+      "META",
+      "GOOGL",
+      "MSFT"
+    ],
+    "html_path": "assets/briefings/market-report/2026-12-17.html"
+  },
+  {
     "id": "market-report-2026-12-16",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
@@ -18,6 +38,46 @@ window.DAILY_BRIEFINGS = [
       "MSFT"
     ],
     "html_path": "assets/briefings/market-report/2026-12-16.html"
+  },
+  {
+    "id": "frontier-tech-2026-12-16",
+    "stream": "frontier-tech",
+    "stream_label_kr": "빅테크 & 4대 미래기술 (유튜버 10인)",
+    "stream_label_en": "Big Tech & 4 Frontier Techs (Top 10 Creators)",
+    "stream_full_kr": "글로벌 빅테크 & 4대 미래기술 데일리 브리핑 (한·미 Top 10 테크 유튜버 인사이트 에디션)",
+    "stream_full_en": "Global Big Tech & 4 Frontier Technologies Daily Briefing (US/KR Top 10 Creators Edition)",
+    "date": "2026-12-16",
+    "title": "🔭 [글로벌 테크 × 한·미 유튜버 10인 인사이트] 2026-12-16 빅테크·반도체 & 4대 미래기술 데일리 브리핑",
+    "summary": "12월 15일 뉴욕증시는 11월 근원 PPI(+0.4% MoM) 물가 경계감 속에 S&P 500(-1.30%)·나스닥(-0.87%)·다우(-1.62%) 가 일제히 하락했습니다. 엔비디아(NVDA $119.22, -3.56%)는 중국 수출규제 충족 칩(L20·RTX Pro 5000/6000D) 선적 전격 중단 과 아마존 364일 외상·오라클(+10%) $15.7B 장비 금융 공여 논란으로 연간 신저가를 기록한 반면, AMD(+1.78%)·MU(+2.18%)·ARM(+2.86%)·TSLA(+1.00%...",
+    "tags": [
+      "NVDA",
+      "MU",
+      "TSLA",
+      "AVGO",
+      "GOOGL",
+      "AMZN"
+    ],
+    "html_path": "assets/briefings/frontier-tech/2026-12-16.html"
+  },
+  {
+    "id": "buffett-alpha-2026-12-16",
+    "stream": "buffett-alpha",
+    "stream_label_kr": "S&P 500 버핏 알파 스캐너",
+    "stream_label_en": "S&P 500 Buffett Alpha Scanner",
+    "stream_full_kr": "S&P 500 워런 버핏 알파 & 신규 종목 발굴 스캐너",
+    "stream_full_en": "S&P 500 Warren Buffett Alpha & Stock Discovery Scanner",
+    "date": "2026-12-16",
+    "title": "[S&P 500 Buffett Alpha] 워런 버핏형 해자·자사주소각·수주폭발 종목 발굴 리포트",
+    "summary": "[Triple-Cross 알파: GE Vernova(GEV) 12/15 이사 $1.04M 장내 매수 포착!] Track 1 #3(FCFY 9.16%·ROIC 90.86%·낙폭 -40.95%)이자 $196.7B RPO를 보유한 GEV ($706.16)에서 전 Linde CEO Stephen F. Angel 이사의 $1.04M 재량 매수 ( 12/15 Form 4 , 지분 +28%)가 신규 발생해 Track 1·2·3 삼중 교차 시그널을 완성했습니다. [Track 1·2 해자 스트레스 테스트: FIC...",
+    "tags": [
+      "FICO",
+      "IT",
+      "BKNG",
+      "MU",
+      "AVGO",
+      "PLTR"
+    ],
+    "html_path": "assets/briefings/buffett-alpha/2026-12-16.html"
   },
   {
     "id": "market-report-2026-12-15",
