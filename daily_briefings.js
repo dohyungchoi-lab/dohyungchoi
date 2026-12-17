@@ -20,6 +20,26 @@ window.DAILY_BRIEFINGS = [
     "html_path": "assets/briefings/market-report/2026-12-17.html"
   },
   {
+    "id": "buffett-alpha-2026-12-17",
+    "stream": "buffett-alpha",
+    "stream_label_kr": "S&P 500 버핏 알파 스캐너",
+    "stream_label_en": "S&P 500 Buffett Alpha Scanner",
+    "stream_full_kr": "S&P 500 워런 버핏 알파 & 신규 종목 발굴 스캐너",
+    "stream_full_en": "S&P 500 Warren Buffett Alpha & Stock Discovery Scanner",
+    "date": "2026-12-17",
+    "title": "[S&P 500 Buffett Alpha] 워런 버핏형 해자·자사주소각·수주폭발 종목 발굴 리포트",
+    "summary": "[Track 2: AVGO 12/16 FY26 10-K 신규 제출 — RPO $186.0B · $20B 자사주 한도 vs 고객 집중도 49%·RVG 포렌식] 12/16 제출된 Broadcom(AVGO) ($360.68, -27.14%)의 FY26 Form 10-K 에서 연간 매출 $106.5B(+67% YoY) ·영업이익 $54.7B(+115%, OPM 51.4%) ·FCF $45.3B ·확정 RPO $186.0B (12개월 내 35% 인식) 및 12월 $20B 신규 자사주 매입 한도 가 확인됐으...",
+    "tags": [
+      "AVGO",
+      "FICO",
+      "IT",
+      "BKNG",
+      "MU",
+      "PLTR"
+    ],
+    "html_path": "assets/briefings/buffett-alpha/2026-12-17.html"
+  },
+  {
     "id": "market-report-2026-12-16",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
