@@ -20,6 +20,26 @@ window.DAILY_BRIEFINGS = [
     "html_path": "assets/briefings/market-report/2026-12-19.html"
   },
   {
+    "id": "frontier-tech-2026-12-19",
+    "stream": "frontier-tech",
+    "stream_label_kr": "빅테크 & 4대 미래기술 (유튜버 10인)",
+    "stream_label_en": "Big Tech & 4 Frontier Techs (Top 10 Creators)",
+    "stream_full_kr": "글로벌 빅테크 & 4대 미래기술 데일리 브리핑 (한·미 Top 10 테크 유튜버 인사이트 에디션)",
+    "stream_full_en": "Global Big Tech & 4 Frontier Technologies Daily Briefing (US/KR Top 10 Creators Edition)",
+    "date": "2026-12-19",
+    "title": "🔭 [글로벌 테크 × 한·미 유튜버 10인 인사이트] 2026-12-19 빅테크·반도체 & 4대 미래기술 데일리 브리핑",
+    "summary": "12월 18일(현지시각) 뉴욕증시는 사상 최대 $7.6T '네 마녀의 날' 옵션 만기와 앤트로픽 $17B GPU 조달 기대감 속에 S&P 500(7,301.33, +1.46%)·나스닥(24,888.18, +1.92%) 이 3거래일 연속 랠리를 이어갔습니다. 반면 전일 장 마감 후 사상 최대 실적($63.61B 매출·$36B 자사주 매입)을 발표한 마이크론(MU $806.37, -6.22%)은 메모리 가격 둔화 우려로 급락 했고, 한국에선 FC-BGA 6.78조 투자 모멘텀의 삼성전기(980,000...",
+    "tags": [
+      "MU",
+      "IONQ",
+      "AAPL",
+      "NVDA",
+      "AVGO",
+      "MSFT"
+    ],
+    "html_path": "assets/briefings/frontier-tech/2026-12-19.html"
+  },
+  {
     "id": "market-report-2026-12-17",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
