@@ -1,5 +1,25 @@
 window.DAILY_BRIEFINGS = [
   {
+    "id": "market-report-2026-12-19",
+    "stream": "market-report",
+    "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
+    "stream_label_en": "Global Tech & Superinvestor Pulse",
+    "stream_full_kr": "글로벌 테크 & 슈퍼인베스터 데일리 동향 리포트",
+    "stream_full_en": "Global Tech & Superinvestor Daily Trend Report",
+    "date": "2026-12-19",
+    "title": "글로벌 빅테크 & 슈퍼인베스터 데일리 마켓 리포트",
+    "summary": "네 마녀의 날(Quad Witching) S&P 500 7,301(+1.46%)·나스닥 24,888(+1.92%) 3일 랠리 · VIX 17.39 급락 · Anthropic $170억 칩 파이낸싱 · MU 사상 최대 실적 후 -6.22% · 애크먼 \"Stupid Cheap\" 저점 콜 '네 마녀의 날(Quad Witching)' 수급 폭발 속 S&P 500(7,301.33)·나스닥(24,888.18) 3일 연속 강세 랠리 : 전일(12/17) S&P +3.19%·나스닥 +4.14% 폭등에 이어 12...",
+    "tags": [
+      "MU",
+      "NVDA",
+      "PLTR",
+      "MSFT",
+      "GOOGL",
+      "AAPL"
+    ],
+    "html_path": "assets/briefings/market-report/2026-12-19.html"
+  },
+  {
     "id": "market-report-2026-12-17",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
@@ -18,26 +38,6 @@ window.DAILY_BRIEFINGS = [
       "MSFT"
     ],
     "html_path": "assets/briefings/market-report/2026-12-17.html"
-  },
-  {
-    "id": "frontier-tech-2026-12-17",
-    "stream": "frontier-tech",
-    "stream_label_kr": "빅테크 & 4대 미래기술 (유튜버 10인)",
-    "stream_label_en": "Big Tech & 4 Frontier Techs (Top 10 Creators)",
-    "stream_full_kr": "글로벌 빅테크 & 4대 미래기술 데일리 브리핑 (한·미 Top 10 테크 유튜버 인사이트 에디션)",
-    "stream_full_en": "Global Big Tech & 4 Frontier Technologies Daily Briefing (US/KR Top 10 Creators Edition)",
-    "date": "2026-12-17",
-    "title": "🔭 [글로벌 테크 × 한·미 유튜버 10인 인사이트] 2026-12-17 빅테크·반도체 & 4대 미래기술 데일리 브리핑",
-    "summary": "12월 16일 미국 본장은 애플·마이크론의 85억 달러 규모 미국 버지니아산 LPDDR5X(애플 자체 5G 모뎀용) 공급 계약과 미·중 정상회담 이후 AI 칩 수출 유연화 기대감에 힘입어 나스닥(+1.48%)·S&P 500(+1.17%)이 강하게 반등했습니다. 구글 퀀텀 AI는 MIT 첫 상용 납품과 비트코인 secp256k1 21초 해독 연구를 공개했고, 코인베이스는 Base 위 블랙록 iShares ETF 11종 토큰화를, 일라이 릴리는 Biolojic과 $1B+ AI 다중항체 딜을 체결했습니다.",
-    "tags": [
-      "NVDA",
-      "MU",
-      "AAPL",
-      "AVGO",
-      "GOOGL",
-      "TSM"
-    ],
-    "html_path": "assets/briefings/frontier-tech/2026-12-17.html"
   },
   {
     "id": "buffett-alpha-2026-12-17",
