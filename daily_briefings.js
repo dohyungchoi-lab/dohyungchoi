@@ -40,6 +40,26 @@ window.DAILY_BRIEFINGS = [
     "html_path": "assets/briefings/frontier-tech/2026-12-19.html"
   },
   {
+    "id": "buffett-alpha-2026-12-19",
+    "stream": "buffett-alpha",
+    "stream_label_kr": "S&P 500 버핏 알파 스캐너",
+    "stream_label_en": "S&P 500 Buffett Alpha Scanner",
+    "stream_full_kr": "S&P 500 워런 버핏 알파 & 신규 종목 발굴 스캐너",
+    "stream_full_en": "S&P 500 Warren Buffett Alpha & Stock Discovery Scanner",
+    "date": "2026-12-19",
+    "title": "[S&P 500 Buffett Alpha] 워런 버핏형 해자·자사주소각·수주폭발 종목 발굴 리포트",
+    "summary": "[Track 2: MU 12/18 Q1 FY27 10-Q 신규 제출 — 매출 $63.61B(+366%) · 선수금 $26.69B 플로트 · $36B 자사주 한도] 12/18 제출된 Micron(MU) ($806.37, -35.75%, PER 7.28x, ROIC 97.93%)의 Q1 FY27 10-Q 에서 분기 매출 $63.61B(+366.3% YoY) ·GAAP OPM 82.9% ·Adj FCF $36.52B 및 고객 Take-or-Pay 계약 선수금 $26.69B (분기 +$13.78B)·RP...",
+    "tags": [
+      "MU",
+      "IT",
+      "BKNG",
+      "FICO",
+      "VRT",
+      "AVGO"
+    ],
+    "html_path": "assets/briefings/buffett-alpha/2026-12-19.html"
+  },
+  {
     "id": "market-report-2026-12-17",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
