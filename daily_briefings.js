@@ -1,5 +1,25 @@
 window.DAILY_BRIEFINGS = [
   {
+    "id": "market-report-2026-12-21",
+    "stream": "market-report",
+    "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
+    "stream_label_en": "Global Tech & Superinvestor Pulse",
+    "stream_full_kr": "글로벌 테크 & 슈퍼인베스터 데일리 동향 리포트",
+    "stream_full_en": "Global Tech & Superinvestor Daily Trend Report",
+    "date": "2026-12-21",
+    "title": "글로벌 빅테크 & 슈퍼인베스터 데일리 마켓 리포트",
+    "summary": "성탄절 단축 주간 미 선물(+0.1~0.2%) 강보합 · 호르무즈 유조선 기뢰·피격에 Brent유 $90 돌파 · MSFT 양자내성암호 2027년 조기 전환 · AAPL Siri AI 에이전트 & FLiTo 공개 · 시타델 $35억 수익 배분 크리스마스 단축 주간 미 선물 강보합(+0.1~0.2%) vs 호르무즈 해협 유조선 폭발·Brent유 $90 돌파 : 12/18(금) S&P 500(7,301.33)·나스닥(24,888.18) 3일 랠리 이후 일요일 밤 미 주가지수 선물은 완만한 상승세로 개...",
+    "tags": [
+      "MSFT",
+      "AAPL",
+      "PLTR",
+      "NVDA",
+      "GOOGL",
+      "META"
+    ],
+    "html_path": "assets/briefings/market-report/2026-12-21.html"
+  },
+  {
     "id": "market-report-2026-12-19",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
