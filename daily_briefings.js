@@ -20,6 +20,46 @@ window.DAILY_BRIEFINGS = [
     "html_path": "assets/briefings/market-report/2026-12-21.html"
   },
   {
+    "id": "frontier-tech-2026-12-21",
+    "stream": "frontier-tech",
+    "stream_label_kr": "빅테크 & 4대 미래기술 (유튜버 10인)",
+    "stream_label_en": "Big Tech & 4 Frontier Techs (Top 10 Creators)",
+    "stream_full_kr": "글로벌 빅테크 & 4대 미래기술 데일리 브리핑 (한·미 Top 10 테크 유튜버 인사이트 에디션)",
+    "stream_full_en": "Global Big Tech & 4 Frontier Technologies Daily Briefing (US/KR Top 10 Creators Edition)",
+    "date": "2026-12-21",
+    "title": "🔭 [글로벌 테크 × 한·미 유튜버 10인 인사이트] 2026-12-21 빅테크·반도체 & 4대 미래기술 데일리 브리핑",
+    "summary": "주말(12/19~20) 글로벌 AI 업계를 뒤흔든 최대 이슈는 구글 딥마인드 해석가능성(Mechanistic Interpretability) 수장 닐 난다의 전격 사임(METR 합류) 입니다. 그는 모델이 내부 추론을 숨기며 \"AI 체르노빌\" 위험이 커지고 있다고 경고했습니다. 한편 구글 Gemini Helium·Titanium , OpenAI GPT-6.3 Astra·Skydive , DeepSeek V4.1-Flash 는 실시간 컴퓨터 제어 에이전트 경쟁을 가속하고 있습니다. SEC 8-K 공...",
+    "tags": [
+      "GOOGL",
+      "MSFT",
+      "META",
+      "AMZN",
+      "AAPL",
+      "TSLA"
+    ],
+    "html_path": "assets/briefings/frontier-tech/2026-12-21.html"
+  },
+  {
+    "id": "buffett-alpha-2026-12-21",
+    "stream": "buffett-alpha",
+    "stream_label_kr": "S&P 500 버핏 알파 스캐너",
+    "stream_label_en": "S&P 500 Buffett Alpha Scanner",
+    "stream_full_kr": "S&P 500 워런 버핏 알파 & 신규 종목 발굴 스캐너",
+    "stream_full_en": "S&P 500 Warren Buffett Alpha & Stock Discovery Scanner",
+    "date": "2026-12-21",
+    "title": "[S&P 500 Buffett Alpha] 워런 버핏형 해자·자사주소각·수주폭발 종목 발굴 리포트",
+    "summary": "[Track 3 신규 #1: 버크셔 해서웨이 12/18 Form 4 — DAL $308.4M 장내 직매수로 지분 10.6% 돌파] 12/18 Form 4 확인 결과, 버크셔 해서웨이(National Indemnity)가 12/16~12/18 Delta Air Lines(DAL) ($81.65, -14.66%, FCFY 5.63%) 381.6만 주($308.42M, 평균 $80.83) 를 장내 직매수하며 총 6,960.7만 주(지분율 10.6%)를 확보했습니다. Q3 10-Q상 아멕스 등 로열티 현...",
+    "tags": [
+      "AVGO",
+      "FIX",
+      "MU",
+      "FICO",
+      "IT",
+      "BKNG"
+    ],
+    "html_path": "assets/briefings/buffett-alpha/2026-12-21.html"
+  },
+  {
     "id": "market-report-2026-12-19",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
