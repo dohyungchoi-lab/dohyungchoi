@@ -1,5 +1,25 @@
 window.DAILY_BRIEFINGS = [
   {
+    "id": "market-report-2026-12-22",
+    "stream": "market-report",
+    "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
+    "stream_label_en": "Global Tech & Superinvestor Pulse",
+    "stream_full_kr": "글로벌 테크 & 슈퍼인베스터 데일리 동향 리포트",
+    "stream_full_en": "Global Tech & Superinvestor Daily Trend Report",
+    "date": "2026-12-22",
+    "title": "글로벌 빅테크 & 슈퍼인베스터 데일리 마켓 리포트",
+    "summary": "나스닥 25,017.28(+0.52%) 25,000선 돌파 · 10Y 5.02% & Brent유 $90.61 · GOOGL Gemini Helium·미 육군 $3.96억 계약(+2.72%) · 버크셔 DAL 10.6% Form 4 매집 · 시타델 AI 강세 전환 나스닥 25,017.28(+0.52%) 25,000선 돌파 vs 국채 10년물 5.02%·Brent유 $90.61 인플레 부담 : 12/21(월) 미국 증시는 빅테크·AI 반등에 힘입어 4거래일 연속 상승(S&P 7,349.16 · 다우 ...",
+    "tags": [
+      "GOOGL",
+      "PLTR",
+      "AAPL",
+      "MSFT",
+      "NVDA",
+      "META"
+    ],
+    "html_path": "assets/briefings/market-report/2026-12-22.html"
+  },
+  {
     "id": "market-report-2026-12-21",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
