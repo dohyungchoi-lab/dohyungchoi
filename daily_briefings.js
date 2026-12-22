@@ -20,6 +20,26 @@ window.DAILY_BRIEFINGS = [
     "html_path": "assets/briefings/market-report/2026-12-22.html"
   },
   {
+    "id": "buffett-alpha-2026-12-22",
+    "stream": "buffett-alpha",
+    "stream_label_kr": "S&P 500 버핏 알파 스캐너",
+    "stream_label_en": "S&P 500 Buffett Alpha Scanner",
+    "stream_full_kr": "S&P 500 워런 버핏 알파 & 신규 종목 발굴 스캐너",
+    "stream_full_en": "S&P 500 Warren Buffett Alpha & Stock Discovery Scanner",
+    "date": "2026-12-22",
+    "title": "[S&P 500 Buffett Alpha] 워런 버핏형 해자·자사주소각·수주폭발 종목 발굴 리포트",
+    "summary": "[Track 1 신규 #1: Domino's Pizza(DPZ) -15.31% 진입 × Gartner(IT) -13.93% 초고속 소각 1위] DPZ ($365.79, ROIC 146.33%, FCFY 5.28%)가 오늘 처음 -15% 낙폭 구간에 진입해 Track 1 종합 1위(182.4점)에 올랐으며, Q3 10-Q 상 99% 프랜차이즈 모델로 $1.15B 잔여 바이백을 가동 중입니다. IT ($170.57, -33.28%, FCFY 12.02%)는 9M간 $1.22B(782.7만 주) 소각으...",
+    "tags": [
+      "IT",
+      "VRT",
+      "FICO",
+      "MU",
+      "AVGO",
+      "BKNG"
+    ],
+    "html_path": "assets/briefings/buffett-alpha/2026-12-22.html"
+  },
+  {
     "id": "market-report-2026-12-21",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
