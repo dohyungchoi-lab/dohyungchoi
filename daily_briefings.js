@@ -20,6 +20,26 @@ window.DAILY_BRIEFINGS = [
     "html_path": "assets/briefings/market-report/2026-12-23.html"
   },
   {
+    "id": "buffett-alpha-2026-12-23",
+    "stream": "buffett-alpha",
+    "stream_label_kr": "S&P 500 버핏 알파 스캐너",
+    "stream_label_en": "S&P 500 Buffett Alpha Scanner",
+    "stream_full_kr": "S&P 500 워런 버핏 알파 & 신규 종목 발굴 스캐너",
+    "stream_full_en": "S&P 500 Warren Buffett Alpha & Stock Discovery Scanner",
+    "date": "2026-12-23",
+    "title": "[S&P 500 Buffett Alpha] 워런 버핏형 해자·자사주소각·수주폭발 종목 발굴 리포트",
+    "summary": "[Track 1 해자 카니발 지형 변화: DPZ 이탈 · APA 신규 진입(#20) × BKNG·NVR 초고속 소각] 전일 1위 DPZ(-14.74%)가 -15% 낙폭 기준을 벗어나며 FICO ($626.79)가 Track 1 1위에 복귀했고, APA ($41.36, FCFY 15.21%·이사 $1.14M 매수)가 오늘 Top 20에 신규 진입했습니다. BKNG ($152.83, -30.77%, ROIC 71.87%)는 Q3 10-Q 상 9M $9.57B 자사주 매입과 $12.4B 잔여 한도를, ...",
+    "tags": [
+      "BKNG",
+      "FICO",
+      "VRT",
+      "MU",
+      "PLTR",
+      "IT"
+    ],
+    "html_path": "assets/briefings/buffett-alpha/2026-12-23.html"
+  },
+  {
     "id": "market-report-2026-12-22",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
