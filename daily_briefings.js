@@ -1,5 +1,25 @@
 window.DAILY_BRIEFINGS = [
   {
+    "id": "market-report-2026-12-23",
+    "stream": "market-report",
+    "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
+    "stream_label_en": "Global Tech & Superinvestor Pulse",
+    "stream_full_kr": "글로벌 테크 & 슈퍼인베스터 데일리 동향 리포트",
+    "stream_full_en": "Global Tech & Superinvestor Daily Trend Report",
+    "date": "2026-12-23",
+    "title": "글로벌 빅테크 & 슈퍼인베스터 데일리 마켓 리포트",
+    "summary": "미 하원 칩 수출통제(331-0) & S&P NVDA 'AA-' 하향 → SOX -4.57% 급락 · CB 소비자신뢰 92.2(-10.2pt) · META(+1.32%)·GOOGL($289.92) 플랫폼 방어 · 버핏 유산 13D/A & 애크먼 \"MSFT·AMZN Stupid Cheap\" 미 하원 'Export Controls Modernization Act' 331-0 통과 & S&P NVDA 'AA-' 하향 → 반도체(SOX -4.57%) 급락 : 12/22(화) 미 하원이 AI Overwat...",
+    "tags": [
+      "NVDA",
+      "META",
+      "GOOGL",
+      "MSFT",
+      "AMZN",
+      "AVGO"
+    ],
+    "html_path": "assets/briefings/market-report/2026-12-23.html"
+  },
+  {
     "id": "market-report-2026-12-22",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
