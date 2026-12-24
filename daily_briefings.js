@@ -1,5 +1,25 @@
 window.DAILY_BRIEFINGS = [
   {
+    "id": "market-report-2026-12-24",
+    "stream": "market-report",
+    "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
+    "stream_label_en": "Global Tech & Superinvestor Pulse",
+    "stream_full_kr": "글로벌 테크 & 슈퍼인베스터 데일리 동향 리포트",
+    "stream_full_en": "Global Tech & Superinvestor Daily Trend Report",
+    "date": "2026-12-24",
+    "title": "글로벌 빅테크 & 슈퍼인베스터 데일리 마켓 리포트",
+    "summary": "다우 50,106 사상 첫 5만 돌파 & 나스닥 25,030 회복 · 미·중 무역휴전 6개월 연장 · 11월 근원 PCE 3.4%(3년래 최고) · NVDA +4.36%(SpaceX $2,500억 칩 수주설) · 시타델 $35억 수익 환원 미·중 '부산 무역휴전' 6개월 연장(2027.07.10까지) & 트럼프 칩 규제 완화 시사 → 다우 50,106·나스닥 25,030 회복 : 스콧 베센트 재무장관과 제이미슨 그리어 USTR 대표가 장 마감 직전 미·중 관세·희토류 무역휴전(Busan Agree...",
+    "tags": [
+      "NVDA",
+      "PLTR",
+      "GOOGL",
+      "AAPL",
+      "AVGO",
+      "MSFT"
+    ],
+    "html_path": "assets/briefings/market-report/2026-12-24.html"
+  },
+  {
     "id": "market-report-2026-12-23",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
