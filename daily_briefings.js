@@ -20,6 +20,26 @@ window.DAILY_BRIEFINGS = [
     "html_path": "assets/briefings/market-report/2026-12-24.html"
   },
   {
+    "id": "frontier-tech-2026-12-24",
+    "stream": "frontier-tech",
+    "stream_label_kr": "빅테크 & 4대 미래기술 (유튜버 10인)",
+    "stream_label_en": "Big Tech & 4 Frontier Techs (Top 10 Creators)",
+    "stream_full_kr": "글로벌 빅테크 & 4대 미래기술 데일리 브리핑 (한·미 Top 10 테크 유튜버 인사이트 에디션)",
+    "stream_full_en": "Global Big Tech & 4 Frontier Technologies Daily Briefing (US/KR Top 10 Creators Edition)",
+    "date": "2026-12-24",
+    "title": "🔭 [글로벌 테크 × 한·미 유튜버 10인 인사이트] 2026-12-24 빅테크·반도체 & 4대 미래기술 데일리 브리핑",
+    "summary": "NYT가 SpaceX의 2027년 $2,500억 규모 엔비디아 칩 구매 계획 을 보도하며 NVDA(+4.36%)가 급반등한 반면, 중국 빅테크는 인텔 'Crescent Island' 200만+ 대($16B~$22B) 약정 으로 우회로를 열었습니다. 한편 미 의회가 수출통제 현대화법(AI Overwatch·Chip Security·MATCH Act) 을 만장일치급으로 통과시키자 트럼프 대통령이 거부권을 시사해 도쿄일렉트론(-2.53%)·어드반테스트(-5.99%)·TSMC(-3.06%)가 흔들렸습니다...",
+    "tags": [
+      "NVDA",
+      "GOOGL",
+      "MSFT",
+      "META",
+      "AMZN",
+      "AAPL"
+    ],
+    "html_path": "assets/briefings/frontier-tech/2026-12-24.html"
+  },
+  {
     "id": "market-report-2026-12-23",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
