@@ -40,6 +40,26 @@ window.DAILY_BRIEFINGS = [
     "html_path": "assets/briefings/frontier-tech/2026-12-24.html"
   },
   {
+    "id": "buffett-alpha-2026-12-24",
+    "stream": "buffett-alpha",
+    "stream_label_kr": "S&P 500 버핏 알파 스캐너",
+    "stream_label_en": "S&P 500 Buffett Alpha Scanner",
+    "stream_full_kr": "S&P 500 워런 버핏 알파 & 신규 종목 발굴 스캐너",
+    "stream_full_en": "S&P 500 Warren Buffett Alpha & Stock Discovery Scanner",
+    "date": "2026-12-24",
+    "title": "[S&P 500 Buffett Alpha] 워런 버핏형 해자·자사주소각·수주폭발 종목 발굴 리포트",
+    "summary": "[Track 1 해자 카니발 35종목 확대: GEV $20B 바이백·RPO $196.7B × Gartner -13.93% 소각 × Adobe PER 11.2x] GEV ($814.77, -31.87%, ROIC 90.86%)는 Q3 10-Q 상 수주잔고 $196.7B·바이백 한도 $20B 증액과 이사 $1.04M 장내 직매수가 교차했습니다. Track 1B 1위 Gartner(IT) (-13.93% 소각, FCFY 11.90%)와 Adobe(ADBE) ($205.06, -42.51%, FCFY 1...",
+    "tags": [
+      "IT",
+      "AVGO",
+      "FICO",
+      "BKNG",
+      "MU",
+      "PLTR"
+    ],
+    "html_path": "assets/briefings/buffett-alpha/2026-12-24.html"
+  },
+  {
     "id": "market-report-2026-12-23",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
