@@ -1,5 +1,25 @@
 window.DAILY_BRIEFINGS = [
   {
+    "id": "market-report-2026-12-25",
+    "stream": "market-report",
+    "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
+    "stream_label_en": "Global Tech & Superinvestor Pulse",
+    "stream_full_kr": "글로벌 테크 & 슈퍼인베스터 데일리 동향 리포트",
+    "stream_full_en": "Global Tech & Superinvestor Daily Trend Report",
+    "date": "2026-12-25",
+    "title": "글로벌 빅테크 & 슈퍼인베스터 데일리 마켓 리포트",
+    "summary": "S&P 7,430·다우 50,539·나스닥 25,187 산타 랠리 · 트럼프 S.6088 칩 규제 서명 선회(SOX -0.90%) · GOOGL +1.21% · META COO Form 4 매도 · 버리 AAPL·PLTR 공매도 공세 크리스마스 이브 산타 랠리(S&P 7,430.93 · 다우 50,539.15) vs 트럼프 S.6088 칩 규제 서명 선회 : 미·중 무역휴전 6개월 연장(2027.07.10까지)과 VIX 14.82(-5.48%) 안정에 힘입어 3대 지수가 일제히 상승 마감했습니다....",
+    "tags": [
+      "GOOGL",
+      "META",
+      "AAPL",
+      "PLTR",
+      "MSFT",
+      "NVDA"
+    ],
+    "html_path": "assets/briefings/market-report/2026-12-25.html"
+  },
+  {
     "id": "market-report-2026-12-24",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
