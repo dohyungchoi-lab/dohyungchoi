@@ -20,6 +20,26 @@ window.DAILY_BRIEFINGS = [
     "html_path": "assets/briefings/market-report/2026-12-25.html"
   },
   {
+    "id": "frontier-tech-2026-12-25",
+    "stream": "frontier-tech",
+    "stream_label_kr": "빅테크 & 4대 미래기술 (유튜버 10인)",
+    "stream_label_en": "Big Tech & 4 Frontier Techs (Top 10 Creators)",
+    "stream_full_kr": "글로벌 빅테크 & 4대 미래기술 데일리 브리핑 (한·미 Top 10 테크 유튜버 인사이트 에디션)",
+    "stream_full_en": "Global Big Tech & 4 Frontier Technologies Daily Briefing (US/KR Top 10 Creators Edition)",
+    "date": "2026-12-25",
+    "title": "🔭 [글로벌 테크 × 한·미 유튜버 10인 인사이트] 2026-12-25 빅테크·반도체 & 4대 미래기술 데일리 브리핑",
+    "summary": "거부권을 시사했던 트럼프 대통령이 12/24 대중국 수출통제현대화법 서명 방침으로 선회 하며 동맹국 장비·AI 칩 규제 변수가 재부각됐습니다. 한편 구글 TPU v7(Ironwood)이 메타·애플·앤트로픽 대상 '상용 실리콘(Merchant Silicon)' 으로 확장하자, 엔비디아는 올해 150여 개 AI 라운드에 $70B+ 직접 투자 로 CUDA 락인(Lock-in)을 방어했습니다. 12/24 이사회서 SK하이닉스가 $10B(약 13.4조 원) AI·반도체 외부 펀드 출자 를 공시했고, 삼성전...",
+    "tags": [
+      "GOOGL",
+      "MSFT",
+      "META",
+      "AMZN",
+      "AAPL",
+      "TSLA"
+    ],
+    "html_path": "assets/briefings/frontier-tech/2026-12-25.html"
+  },
+  {
     "id": "market-report-2026-12-24",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
