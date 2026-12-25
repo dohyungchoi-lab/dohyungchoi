@@ -40,6 +40,26 @@ window.DAILY_BRIEFINGS = [
     "html_path": "assets/briefings/frontier-tech/2026-12-25.html"
   },
   {
+    "id": "buffett-alpha-2026-12-25",
+    "stream": "buffett-alpha",
+    "stream_label_kr": "S&P 500 버핏 알파 스캐너",
+    "stream_label_en": "S&P 500 Buffett Alpha Scanner",
+    "stream_full_kr": "S&P 500 워런 버핏 알파 & 신규 종목 발굴 스캐너",
+    "stream_full_en": "S&P 500 Warren Buffett Alpha & Stock Discovery Scanner",
+    "date": "2026-12-25",
+    "title": "[S&P 500 Buffett Alpha] 워런 버핏형 해자·자사주소각·수주폭발 종목 발굴 리포트",
+    "summary": "[Track 1 해자 카니발 1위 FICO(-64.3%) 해자 균열 vs INTU(-58.1%) Bending Spoons $3.68B 결단] FICO ($635.17, ROIC 83.45%, 169.3점)는 FY26 10-K 상 $3.1B 자사주 소각(-10% 기말주식수)에도 FHFA VantageScore 동등 경쟁 및 부채 $5.26B 급증 리스크가 공존합니다. 반면 Intuit(INTU) ($284.41, FCFY 12.25%)는 Q1 10-Q 상 부진한 Mailchimp를 버크셔 편입사 ...",
+    "tags": [
+      "FICO",
+      "MU",
+      "FIX",
+      "IT",
+      "BKNG",
+      "AVGO"
+    ],
+    "html_path": "assets/briefings/buffett-alpha/2026-12-25.html"
+  },
+  {
     "id": "market-report-2026-12-24",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
