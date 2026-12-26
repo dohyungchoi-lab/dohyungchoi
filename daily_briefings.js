@@ -20,6 +20,26 @@ window.DAILY_BRIEFINGS = [
     "html_path": "assets/briefings/market-report/2026-12-26.html"
   },
   {
+    "id": "frontier-tech-2026-12-26",
+    "stream": "frontier-tech",
+    "stream_label_kr": "빅테크 & 4대 미래기술 (유튜버 10인)",
+    "stream_label_en": "Big Tech & 4 Frontier Techs (Top 10 Creators)",
+    "stream_full_kr": "글로벌 빅테크 & 4대 미래기술 데일리 브리핑 (한·미 Top 10 테크 유튜버 인사이트 에디션)",
+    "stream_full_en": "Global Big Tech & 4 Frontier Technologies Daily Briefing (US/KR Top 10 Creators Edition)",
+    "date": "2026-12-26",
+    "title": "🔭 [글로벌 테크 × 한·미 유튜버 10인 인사이트] 2026-12-26 빅테크·반도체 & 4대 미래기술 데일리 브리핑",
+    "summary": "트럼프 대통령의 '수출통제현대화법(S.6088)' 서명 선회 에 맞서 12/25 중국 상무부·외교부가 '단호한 대응(보복)'을 경고 하며, 12/25 아시아 유일 개장국인 일본 닛케이(-0.61%)와 도쿄일렉트론(-1.75%) · 어드반테스트(-2.20%) 가 숨고르기했습니다. 한편 TSMC($22.6B 텍사스 2나노)·마이크론($25B NY HBM 패키징) 의 북미 증설과 삼성전기 유리기판·SK하이닉스 $10B AI 펀드 가동이 2027 공급망 재편을 가속합니다. 피지컬 AI에선 Figure A...",
+    "tags": [
+      "GOOGL",
+      "MSFT",
+      "META",
+      "AMZN",
+      "AAPL",
+      "TSLA"
+    ],
+    "html_path": "assets/briefings/frontier-tech/2026-12-26.html"
+  },
+  {
     "id": "market-report-2026-12-25",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
