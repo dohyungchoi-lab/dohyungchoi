@@ -40,6 +40,26 @@ window.DAILY_BRIEFINGS = [
     "html_path": "assets/briefings/frontier-tech/2026-12-26.html"
   },
   {
+    "id": "buffett-alpha-2026-12-26",
+    "stream": "buffett-alpha",
+    "stream_label_kr": "S&P 500 버핏 알파 스캐너",
+    "stream_label_en": "S&P 500 Buffett Alpha Scanner",
+    "stream_full_kr": "S&P 500 워런 버핏 알파 & 신규 종목 발굴 스캐너",
+    "stream_full_en": "S&P 500 Warren Buffett Alpha & Stock Discovery Scanner",
+    "date": "2026-12-26",
+    "title": "[S&P 500 Buffett Alpha] 워런 버핏형 해자·자사주소각·수주폭발 종목 발굴 리포트",
+    "summary": "[Track 1 해자 검증: BKNG(-30.7%) FTC $1B 일회성 착시 vs LULU(-55.7%) 미주 컴프 -19% 가치함정 경계] Booking Holdings(BKNG) ($153.00, ROIC 71.87%, FCFY 8.12%)는 Q3 10-Q 상 Priceline FTC 충당금($900M 매출차감+$100M 비용)에도 숙박일수가 +7%로 재가속하고 9M FCF $7.82B 기반 $9.57B를 소각(-5.52% 주식수)했습니다. 반면 Lululemon(LULU) ($96.18, ...",
+    "tags": [
+      "BKNG",
+      "CAT",
+      "IT",
+      "FICO",
+      "MU",
+      "AVGO"
+    ],
+    "html_path": "assets/briefings/buffett-alpha/2026-12-26.html"
+  },
+  {
     "id": "market-report-2026-12-25",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
