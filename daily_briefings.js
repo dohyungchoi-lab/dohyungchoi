@@ -1,5 +1,25 @@
 window.DAILY_BRIEFINGS = [
   {
+    "id": "market-report-2026-12-26",
+    "stream": "market-report",
+    "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
+    "stream_label_en": "Global Tech & Superinvestor Pulse",
+    "stream_full_kr": "글로벌 테크 & 슈퍼인베스터 데일리 동향 리포트",
+    "stream_full_en": "Global Tech & Superinvestor Daily Trend Report",
+    "date": "2026-12-26",
+    "title": "글로벌 빅테크 & 슈퍼인베스터 데일리 마켓 리포트",
+    "summary": "12/25 아시아(니케이 -0.6% · 상해 -0.73%) S.6088 경계 약세 · BTC $50,000+ 회복(Anthropic 양자내성 분석) · 드럭큰밀러 PLTR 재진입 vs 버리 숏 · 아벨 체제 버크셔 현금 요새 미 증시 휴장 속 아시아(12/25) 동반 약세 vs 크립토·양자 리스크 안도 랠리 : 12/25 성탄절 미·한 증시가 휴장한 가운데 개장한 일본(니케이 -0.6%)과 중국(상해 -0.73%)은 트럼프 대통령의 대중 칩 수출통제 법안 S.6088 서명 선언 과 일본 FY202...",
+    "tags": [
+      "PLTR",
+      "META",
+      "MSFT",
+      "GOOGL",
+      "AAPL",
+      "NVDA"
+    ],
+    "html_path": "assets/briefings/market-report/2026-12-26.html"
+  },
+  {
     "id": "market-report-2026-12-25",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
