@@ -40,6 +40,26 @@ window.DAILY_BRIEFINGS = [
     "html_path": "assets/briefings/frontier-tech/2026-12-27.html"
   },
   {
+    "id": "buffett-alpha-2026-12-27",
+    "stream": "buffett-alpha",
+    "stream_label_kr": "S&P 500 버핏 알파 스캐너",
+    "stream_label_en": "S&P 500 Buffett Alpha Scanner",
+    "stream_full_kr": "S&P 500 워런 버핏 알파 & 신규 종목 발굴 스캐너",
+    "stream_full_en": "S&P 500 Warren Buffett Alpha & Stock Discovery Scanner",
+    "date": "2026-12-27",
+    "title": "[S&P 500 Buffett Alpha] 워런 버핏형 해자·자사주소각·수주폭발 종목 발굴 리포트",
+    "summary": "[Track 2 AI 냉각·전력 인프라: VRT(-51.2%) 순수 유기적 +55% 성장 × 선수금 $4.12B(+189% YoY) & 순현금 전환] Vertiv(VRT) ($185.55, ROIC 27.24%, FCFY 4.37%)는 Q3 10-Q 상 Q3 매출 $4.31B(+61.2% YoY) 성장분의 약 90%가 순수 유기적 수요로 확인됐으며, 유동 이연수익이 $4.12B(+189% YoY)로 급증하는 가운데 현금 $3.51B가 장기부채($2.93B)를 넘어서며 순현금 $588M 전환 및 1...",
+    "tags": [
+      "VRT",
+      "IT",
+      "FICO",
+      "BKNG",
+      "MU",
+      "AVGO"
+    ],
+    "html_path": "assets/briefings/buffett-alpha/2026-12-27.html"
+  },
+  {
     "id": "market-report-2026-12-26",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
