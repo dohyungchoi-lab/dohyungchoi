@@ -20,6 +20,26 @@ window.DAILY_BRIEFINGS = [
     "html_path": "assets/briefings/market-report/2026-12-27.html"
   },
   {
+    "id": "frontier-tech-2026-12-27",
+    "stream": "frontier-tech",
+    "stream_label_kr": "빅테크 & 4대 미래기술 (유튜버 10인)",
+    "stream_label_en": "Big Tech & 4 Frontier Techs (Top 10 Creators)",
+    "stream_full_kr": "글로벌 빅테크 & 4대 미래기술 데일리 브리핑 (한·미 Top 10 테크 유튜버 인사이트 에디션)",
+    "stream_full_en": "Global Big Tech & 4 Frontier Technologies Daily Briefing (US/KR Top 10 Creators Edition)",
+    "date": "2026-12-27",
+    "title": "🔭 [글로벌 테크 × 한·미 유튜버 10인 인사이트] 2026-12-27 빅테크·반도체 & 4대 미래기술 데일리 브리핑",
+    "summary": "크리스마스 연휴(12/25~26) 사이 트럼프 대통령의 수출통제현대화법(S.6088) 서명 재확인 에 중국 상무부·외교부가 '공급망 대혼란·단호한 보복'을 경고했고, EU 집행위도 역외 적용에 \"모든 옵션이 열려 있다\"며 반발 했습니다. 한편 트렌드포스는 2027년 삼성전자의 HBM 점유율 40% 선두 복귀(SK하이닉스 32%) 를 전망했고, 삼성전기는 브로드컴·TSMC 실장 유리기판 평가 통과 로 후공정 주도권을 다졌습니다. 피지컬 AI에선 한국 레인보우로보틱스 RB-Y1이 미 FCC 커버드 리...",
+    "tags": [
+      "GOOGL",
+      "AMZN",
+      "MSFT",
+      "META",
+      "AAPL",
+      "TSLA"
+    ],
+    "html_path": "assets/briefings/frontier-tech/2026-12-27.html"
+  },
+  {
     "id": "market-report-2026-12-26",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
