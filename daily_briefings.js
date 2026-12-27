@@ -1,5 +1,25 @@
 window.DAILY_BRIEFINGS = [
   {
+    "id": "market-report-2026-12-27",
+    "stream": "market-report",
+    "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
+    "stream_label_en": "Global Tech & Superinvestor Pulse",
+    "stream_full_kr": "글로벌 테크 & 슈퍼인베스터 데일리 동향 리포트",
+    "stream_full_en": "Global Tech & Superinvestor Daily Trend Report",
+    "date": "2026-12-27",
+    "title": "글로벌 빅테크 & 슈퍼인베스터 데일리 마켓 리포트",
+    "summary": "12/28~31 연말 4거래일 · 산타 랠리(3년 연속 부진 탈출 여부) vs 2027 'Show Me the Profits' · GOOGL TPU $1,300억 전망 vs META 네덜란드 스마트글라스 판매금지 연말 마지막 4거래일(12/28~31) 앞둔 '산타 랠리'와 2027 '수익성 증명(Show Me the Profits)' 대전환 : 2023~2025년 3년 연속 실패했던 산타 랠리 윈도우(12/24~1/5) 첫날을 S&P 500(+0.71%, 7,430.93) 상승으로 연 월가는 Ta...",
+    "tags": [
+      "GOOGL",
+      "META",
+      "MSFT",
+      "PLTR",
+      "AAPL",
+      "NVDA"
+    ],
+    "html_path": "assets/briefings/market-report/2026-12-27.html"
+  },
+  {
     "id": "market-report-2026-12-26",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
