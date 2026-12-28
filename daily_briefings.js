@@ -1,5 +1,25 @@
 window.DAILY_BRIEFINGS = [
   {
+    "id": "market-report-2026-12-28",
+    "stream": "market-report",
+    "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
+    "stream_label_en": "Global Tech & Superinvestor Pulse",
+    "stream_full_kr": "글로벌 테크 & 슈퍼인베스터 데일리 동향 리포트",
+    "stream_full_en": "Global Tech & Superinvestor Daily Trend Report",
+    "date": "2026-12-28",
+    "title": "글로벌 빅테크 & 슈퍼인베스터 데일리 마켓 리포트",
+    "summary": "2026년 마지막 4거래일(12/28~31) 개막 & 12/30 FOMC 의사록 카운트다운 · S.6088 수출통제 vs GOOGL TPU·아벨 체제 버크셔 DAL 10.6% 돌파 연말 4거래일(12/28~31) 개장 및 12/30 FOMC 의사록: 금리 인상 사이클 속 '산타 랠리' 시험대 : 크리스마스 휴장 직전 S&P 500(+0.71%, 7,430.93)과 나스닥(+0.63%)이 5주래 최고치로 상승했으나, 일요일 밤 선물(S&P -0.11%·NDX -0.26%)은 소폭 차익실현으로 숨고르...",
+    "tags": [
+      "GOOGL",
+      "NVDA",
+      "META",
+      "MSFT",
+      "PLTR",
+      "AAPL"
+    ],
+    "html_path": "assets/briefings/market-report/2026-12-28.html"
+  },
+  {
     "id": "market-report-2026-12-27",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
