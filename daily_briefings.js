@@ -20,6 +20,46 @@ window.DAILY_BRIEFINGS = [
     "html_path": "assets/briefings/market-report/2026-12-28.html"
   },
   {
+    "id": "frontier-tech-2026-12-28",
+    "stream": "frontier-tech",
+    "stream_label_kr": "빅테크 & 4대 미래기술 (유튜버 10인)",
+    "stream_label_en": "Big Tech & 4 Frontier Techs (Top 10 Creators)",
+    "stream_full_kr": "글로벌 빅테크 & 4대 미래기술 데일리 브리핑 (한·미 Top 10 테크 유튜버 인사이트 에디션)",
+    "stream_full_en": "Global Big Tech & 4 Frontier Technologies Daily Briefing (US/KR Top 10 Creators Edition)",
+    "date": "2026-12-28",
+    "title": "🔭 [글로벌 테크 × 한·미 유튜버 10인 인사이트] 2026-12-28 빅테크·반도체 & 4대 미래기술 데일리 브리핑",
+    "summary": "12/27(현지시간) 트럼프 대통령이 미 의회 만장일치 통과 수출통제현대화법(S.6088) 에 \"불필요하고 미·중 관계에 타격\"이라며 직접 서명을 거부하되 거부권도 행사하지 않아 1월 1일 자동 발효 를 허용했습니다. 12/31 삼성(시안)·SK하이닉스(우시·다롄) 중국 팹 장비 유예 만료(D-3) 가 임박한 가운데, 12/27 SK하이닉스는 7세대 HBM4E 8단(32GB) 조기 양산 돌입 을 공식 선언했고, 삼성전자는 북미 AI 냉각사 '모덱서스' 19.2조 M&A 및 이재용 회장 홍콩·선전 ...",
+    "tags": [
+      "GOOGL",
+      "AMZN",
+      "MSFT",
+      "META",
+      "AAPL",
+      "TSLA"
+    ],
+    "html_path": "assets/briefings/frontier-tech/2026-12-28.html"
+  },
+  {
+    "id": "buffett-alpha-2026-12-28",
+    "stream": "buffett-alpha",
+    "stream_label_kr": "S&P 500 버핏 알파 스캐너",
+    "stream_label_en": "S&P 500 Buffett Alpha Scanner",
+    "stream_full_kr": "S&P 500 워런 버핏 알파 & 신규 종목 발굴 스캐너",
+    "stream_full_en": "S&P 500 Warren Buffett Alpha & Stock Discovery Scanner",
+    "date": "2026-12-28",
+    "title": "[S&P 500 Buffett Alpha] 워런 버핏형 해자·자사주소각·수주폭발 종목 발굴 리포트",
+    "summary": "[Track 1 해자 스트레스 테스트: FICO(-64.3%) 90% 독점 마진 균열 vs IT(-13.93% 소각) 자본잠식형 극한 카니발] Fair Isaac(FICO) ($635.17, ROIC 83.45%, PER 17.49x)는 FY26 10-K 상 Scores 영업이익률이 90%($1.49B)에 달했으나 9월 FHFA 단일 가격 그리드 도입(VantageScore 4.0 $0.99 경쟁)과 $65M 반독점 합의·$5.3B 차입 바이백 부채가 하방 압력을 키웠습니다. 반면 Gartner(...",
+    "tags": [
+      "FICO",
+      "IT",
+      "FIX",
+      "AVGO",
+      "BKNG",
+      "MU"
+    ],
+    "html_path": "assets/briefings/buffett-alpha/2026-12-28.html"
+  },
+  {
     "id": "market-report-2026-12-27",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
