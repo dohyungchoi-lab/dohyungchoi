@@ -20,6 +20,26 @@ window.DAILY_BRIEFINGS = [
     "html_path": "assets/briefings/market-report/2026-12-29.html"
   },
   {
+    "id": "frontier-tech-2026-12-29",
+    "stream": "frontier-tech",
+    "stream_label_kr": "빅테크 & 4대 미래기술 (유튜버 10인)",
+    "stream_label_en": "Big Tech & 4 Frontier Techs (Top 10 Creators)",
+    "stream_full_kr": "글로벌 빅테크 & 4대 미래기술 데일리 브리핑 (한·미 Top 10 테크 유튜버 인사이트 에디션)",
+    "stream_full_en": "Global Big Tech & 4 Frontier Technologies Daily Briefing (US/KR Top 10 Creators Edition)",
+    "date": "2026-12-29",
+    "title": "🔭 [글로벌 테크 × 한·미 유튜버 10인 인사이트] 2026-12-29 빅테크·반도체 & 4대 미래기술 데일리 브리핑",
+    "summary": "뉴욕타임스(NYT) 보도로 SpaceX가 2027년 엔비디아 칩 $2,500억(예상 매출 $7,000억의 1/3) 구매 및 파격 리베이트·우선 공급 계약을 맺은 사실이 부각되며 AI 컴퓨트 집중화가 재확인됐습니다. 한편 SK하이닉스는 12/28 업계 최초 7세대 HBM4E 8단 양산 착수 를 공식화했고, 삼성전자는 창사 최대 $14.5B(19.2조 원) 모덱서스 데이터센터 냉각 인수 로 맞섰으나, 12/28 코스피는 12/31 중국 팹 유예 만료(D-2)·개인 매도에 5,139.09(-2.05%)...",
+    "tags": [
+      "IONQ",
+      "GOOGL",
+      "AMZN",
+      "MSFT",
+      "META",
+      "AAPL"
+    ],
+    "html_path": "assets/briefings/frontier-tech/2026-12-29.html"
+  },
+  {
     "id": "market-report-2026-12-28",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
