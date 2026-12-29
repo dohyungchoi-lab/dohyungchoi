@@ -1,5 +1,25 @@
 window.DAILY_BRIEFINGS = [
   {
+    "id": "market-report-2026-12-29",
+    "stream": "market-report",
+    "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
+    "stream_label_en": "Global Tech & Superinvestor Pulse",
+    "stream_full_kr": "글로벌 테크 & 슈퍼인베스터 데일리 동향 리포트",
+    "stream_full_en": "Global Tech & Superinvestor Daily Trend Report",
+    "date": "2026-12-29",
+    "title": "글로벌 빅테크 & 슈퍼인베스터 데일리 마켓 리포트",
+    "summary": "미군 쿠바 공습 & S.6088 수출통제법 무서명 발효(1/1) 충격 속 SOX(+0.84%) 반등 · 12/30 FOMC 의사록 & Q4 13F 스냅샷 마감 카운트다운 미군의 쿠바 하바나 공습 충격에도 장중 낙폭 축소: 여행주 급락·에너지 충격 제한 : 12/28(월) 미국이 쿠바 하바나 항구의 해군 조선소·드론 시설을 정밀 타격(1961년 피그스만 이후 첫 직접 군사행동)하고 FAA가 쿠바 영공 제한을 발령하면서 크루즈(NCLH -3%~5%, RCL -2.3%)와 항공주(AAL·DAL·UAL ...",
+    "tags": [
+      "NVDA",
+      "GOOGL",
+      "META",
+      "MSFT",
+      "AAPL",
+      "PLTR"
+    ],
+    "html_path": "assets/briefings/market-report/2026-12-29.html"
+  },
+  {
     "id": "market-report-2026-12-28",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
