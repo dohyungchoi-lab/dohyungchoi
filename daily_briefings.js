@@ -20,6 +20,46 @@ window.DAILY_BRIEFINGS = [
     "html_path": "assets/briefings/market-report/2026-12-30.html"
   },
   {
+    "id": "frontier-tech-2026-12-30",
+    "stream": "frontier-tech",
+    "stream_label_kr": "빅테크 & 4대 미래기술 (유튜버 10인)",
+    "stream_label_en": "Big Tech & 4 Frontier Techs (Top 10 Creators)",
+    "stream_full_kr": "글로벌 빅테크 & 4대 미래기술 데일리 브리핑 (한·미 Top 10 테크 유튜버 인사이트 에디션)",
+    "stream_full_en": "Global Big Tech & 4 Frontier Technologies Daily Briefing (US/KR Top 10 Creators Edition)",
+    "date": "2026-12-30",
+    "title": "🔭 [글로벌 테크 × 한·미 유튜버 10인 인사이트] 2026-12-30 빅테크·반도체 & 4대 미래기술 데일리 브리핑",
+    "summary": "12/29 구글이 외부 해커의 직원 계정 악용으로 테스트 서버 내 Gemini 4 Hydrogen·Carbon 모델 코드가 탈취됐다고 공식 발표 (고객·학습 데이터 무관)하며 AI 모델 보안 경계감이 고조됐습니다. 한편 밤사이 미 증시에서 마이크론(MU)이 -4.5%($712.35) 급락 하고 오늘(12/30) 오전 신한투자증권이 메모리 현물 둔화를 반영해 삼전(32만)·하이닉스(190만) 목표가를 하향 했으나, 장기공급계약(LTA) 방어력과 HBM4E 8단 양산·루빈 FC-BGA 기판 모멘텀은 ...",
+    "tags": [
+      "MU",
+      "GOOGL",
+      "AMZN",
+      "MSFT",
+      "META",
+      "AAPL"
+    ],
+    "html_path": "assets/briefings/frontier-tech/2026-12-30.html"
+  },
+  {
+    "id": "buffett-alpha-2026-12-30",
+    "stream": "buffett-alpha",
+    "stream_label_kr": "S&P 500 버핏 알파 스캐너",
+    "stream_label_en": "S&P 500 Buffett Alpha Scanner",
+    "stream_full_kr": "S&P 500 워런 버핏 알파 & 신규 종목 발굴 스캐너",
+    "stream_full_en": "S&P 500 Warren Buffett Alpha & Stock Discovery Scanner",
+    "date": "2026-12-30",
+    "title": "[S&P 500 Buffett Alpha] 워런 버핏형 해자·자사주소각·수주폭발 종목 발굴 리포트",
+    "summary": "[Track 1 해자 카니발 × 매입가 할인: AMP(-11.9% 할인 · $5.69B 한도) · DECK(-20.8% 할인 · $4.40B 한도) · NVR(-25.4% 할인)] Ameriprise(AMP) ($479.48, PER 10.79x, ROIC 36.13%)는 Q3 10-Q 상 자산관리(AWM)가 세그먼트 이익의 76%($989M)를 내는 가운데 시총 13.6%($5.69B) 바이백 한도를 확보했고, Deckers(DECK) ($74.19, PER 9.83x, -7.40% 소각)는 무...",
+    "tags": [
+      "VRT",
+      "IT",
+      "FICO",
+      "BKNG",
+      "MU",
+      "AVGO"
+    ],
+    "html_path": "assets/briefings/buffett-alpha/2026-12-30.html"
+  },
+  {
     "id": "market-report-2026-12-29",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
