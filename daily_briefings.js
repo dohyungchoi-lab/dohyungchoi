@@ -1,5 +1,25 @@
 window.DAILY_BRIEFINGS = [
   {
+    "id": "market-report-2026-12-30",
+    "stream": "market-report",
+    "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
+    "stream_label_en": "Global Tech & Superinvestor Pulse",
+    "stream_full_kr": "글로벌 테크 & 슈퍼인베스터 데일리 동향 리포트",
+    "stream_full_en": "Global Tech & Superinvestor Daily Trend Report",
+    "date": "2026-12-30",
+    "title": "글로벌 빅테크 & 슈퍼인베스터 데일리 마켓 리포트",
+    "summary": "미 10년물 금리 5.06%(9연속 상승) 부담 · GOOGL Gemini 4 코드 유출 8-K 공시(-1.74%) · 오늘 12월 FOMC 의사록 공개 & 미·쿠바 단교 미 10년물 금리 5.06%(9거래일 연속 상승) & 7년물 입찰 부진 속 빅테크 하방 압력 : 12/29(화) 미 재무부의 $440억 7년물 국채 입찰이 응찰률 2.30x·테일 1.4bp(낙찰금리 4.985%)로 부진하면서 10년물 금리가 장중 5.10%를 넘어 5.06% 에 마감(2017년 이후 최장 9연속 상승)했습니다. ...",
+    "tags": [
+      "GOOGL",
+      "MU",
+      "NVDA",
+      "AAPL",
+      "PLTR",
+      "MSFT"
+    ],
+    "html_path": "assets/briefings/market-report/2026-12-30.html"
+  },
+  {
     "id": "market-report-2026-12-29",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
