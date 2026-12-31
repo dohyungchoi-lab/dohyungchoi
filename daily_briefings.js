@@ -1,5 +1,25 @@
 window.DAILY_BRIEFINGS = [
   {
+    "id": "market-report-2026-12-31",
+    "stream": "market-report",
+    "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
+    "stream_label_en": "Global Tech & Superinvestor Pulse",
+    "stream_full_kr": "글로벌 테크 & 슈퍼인베스터 데일리 동향 리포트",
+    "stream_full_en": "Global Tech & Superinvestor Daily Trend Report",
+    "date": "2026-12-31",
+    "title": "글로벌 빅테크 & 슈퍼인베스터 데일리 마켓 리포트",
+    "summary": "매파적 12월 FOMC 의사록에 미 증시 3연속 하락(다우 50,000선 하회 · VIX 16.82) · PLTR +2.3% 독주 vs NVDA S.6088 D-1 압박(-2.5%) · 오늘 2026 폐장 및 Q4 13F 마감 매파적 12월 FOMC 의사록 쇼크 — 10년물 5.06% 고착 & 3거래일 연속 하락 : 12/30 오후 공개된 12월 FOMC 의사록에서 \"거의 모든(almost all)\" 위원이 끈적한 인플레이션과 AI 설비투자 호조를 이유로 추가 금리 인상이 적절하다고 판단했으며, ...",
+    "tags": [
+      "PLTR",
+      "NVDA",
+      "AVGO",
+      "MU",
+      "GOOGL",
+      "MSFT"
+    ],
+    "html_path": "assets/briefings/market-report/2026-12-31.html"
+  },
+  {
     "id": "market-report-2026-12-30",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
