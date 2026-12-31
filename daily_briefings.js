@@ -40,6 +40,26 @@ window.DAILY_BRIEFINGS = [
     "html_path": "assets/briefings/frontier-tech/2026-12-31.html"
   },
   {
+    "id": "buffett-alpha-2026-12-31",
+    "stream": "buffett-alpha",
+    "stream_label_kr": "S&P 500 버핏 알파 스캐너",
+    "stream_label_en": "S&P 500 Buffett Alpha Scanner",
+    "stream_full_kr": "S&P 500 워런 버핏 알파 & 신규 종목 발굴 스캐너",
+    "stream_full_en": "S&P 500 Warren Buffett Alpha & Stock Discovery Scanner",
+    "date": "2026-12-31",
+    "title": "[S&P 500 Buffett Alpha] 워런 버핏형 해자·자사주소각·수주폭발 종목 발굴 리포트",
+    "summary": "[Track 1 해자 카니발 × 자본배분 전환: BKNG(-16.9% 매입가 할인) · INTU(Mailchimp $3.68B 매각) · TROW(신규 진입)] Booking(BKNG) ($146.78, ROIC 71.87%, PER 15.83x)는 Q3 10-Q 상 9M $9.93B 자사주 소각(Q3 매입가 ~$176.67 대비 -16.9% 할인)과 75% 머천트 해자를 방어 중인 반면 FTC -$900M 매출 차감이 표면을 눌렀습니다. Intuit(INTU) ($275.70, -58.35%)는...",
+    "tags": [
+      "BKNG",
+      "MU",
+      "IT",
+      "FICO",
+      "AVGO",
+      "PLTR"
+    ],
+    "html_path": "assets/briefings/buffett-alpha/2026-12-31.html"
+  },
+  {
     "id": "market-report-2026-12-30",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
