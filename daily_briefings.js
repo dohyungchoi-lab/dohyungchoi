@@ -20,6 +20,26 @@ window.DAILY_BRIEFINGS = [
     "html_path": "assets/briefings/market-report/2026-12-31.html"
   },
   {
+    "id": "frontier-tech-2026-12-31",
+    "stream": "frontier-tech",
+    "stream_label_kr": "빅테크 & 4대 미래기술 (유튜버 10인)",
+    "stream_label_en": "Big Tech & 4 Frontier Techs (Top 10 Creators)",
+    "stream_full_kr": "글로벌 빅테크 & 4대 미래기술 데일리 브리핑 (한·미 Top 10 테크 유튜버 인사이트 에디션)",
+    "stream_full_en": "Global Big Tech & 4 Frontier Technologies Daily Briefing (US/KR Top 10 Creators Edition)",
+    "date": "2026-12-31",
+    "title": "🔭 [글로벌 테크 × 한·미 유튜버 10인 인사이트] 2026-12-31 빅테크·반도체 & 4대 미래기술 데일리 브리핑",
+    "summary": "12/30 일론 머스크가 SpaceX AI가 엔비디아 블랙웰 칩 120만 개 이상(GB300 100만 개 포함)을 가동 중 이라 밝혔고, 5대 빅테크의 2027년 AI CapEx가 1.2조 달러 에 달할 것이란 전망이 나왔습니다. 그러나 미 증시는 연말 차익실현 속 NVDA(-2.46%)·MU(-1.98%) 가 하락했고, 한국 폐장일(12/30) 삼성전자(-2.76%)·SK하이닉스(-2.85%) 역시 오늘(12/31) 중국 팹 장비 반입 연간 허가 만료와 내일(1/1) 미 S.6088 발효를 앞두...",
+    "tags": [
+      "NVDA",
+      "MU",
+      "IONQ",
+      "GOOGL",
+      "AMZN",
+      "MSFT"
+    ],
+    "html_path": "assets/briefings/frontier-tech/2026-12-31.html"
+  },
+  {
     "id": "market-report-2026-12-30",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
