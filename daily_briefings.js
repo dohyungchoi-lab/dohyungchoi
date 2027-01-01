@@ -40,6 +40,26 @@ window.DAILY_BRIEFINGS = [
     "html_path": "assets/briefings/frontier-tech/2027-01-01.html"
   },
   {
+    "id": "buffett-alpha-2027-01-01",
+    "stream": "buffett-alpha",
+    "stream_label_kr": "S&P 500 버핏 알파 스캐너",
+    "stream_label_en": "S&P 500 Buffett Alpha Scanner",
+    "stream_full_kr": "S&P 500 워런 버핏 알파 & 신규 종목 발굴 스캐너",
+    "stream_full_en": "S&P 500 Warren Buffett Alpha & Stock Discovery Scanner",
+    "date": "2027-01-01",
+    "title": "[S&P 500 Buffett Alpha] 워런 버핏형 해자·자사주소각·수주폭발 종목 발굴 리포트",
+    "summary": "[Track 1 해자 카니발 × 관세 포렌식: EXPE(FCFY 13.74% · B2B +19%) vs LULU(-54.6% · +$1B 바이백 vs IEEPA 환급 $85.5M 착시)] Expedia(EXPE) ($225.03, ROIC 33.30%, -7.72% 소각)는 Q3 10-Q 상 B2B 총예약 +19% YoY·이연 머천트 예약금 $12.58B과 9M $1.5B 소각(평균 $239.47 대비 -6.0% 할인, 잔여 $5.1B)이 견고합니다. 반면 Lululemon(LULU) ($98.6...",
+    "tags": [
+      "CAT",
+      "IT",
+      "FICO",
+      "BKNG",
+      "MU",
+      "AVGO"
+    ],
+    "html_path": "assets/briefings/buffett-alpha/2027-01-01.html"
+  },
+  {
     "id": "market-report-2026-12-31",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
