@@ -20,6 +20,26 @@ window.DAILY_BRIEFINGS = [
     "html_path": "assets/briefings/market-report/2027-01-01.html"
   },
   {
+    "id": "frontier-tech-2027-01-01",
+    "stream": "frontier-tech",
+    "stream_label_kr": "빅테크 & 4대 미래기술 (유튜버 10인)",
+    "stream_label_en": "Big Tech & 4 Frontier Techs (Top 10 Creators)",
+    "stream_full_kr": "글로벌 빅테크 & 4대 미래기술 데일리 브리핑 (한·미 Top 10 테크 유튜버 인사이트 에디션)",
+    "stream_full_en": "Global Big Tech & 4 Frontier Technologies Daily Briefing (US/KR Top 10 Creators Edition)",
+    "date": "2027-01-01",
+    "title": "🔭 [글로벌 테크 × 한·미 유튜버 10인 인사이트] 2027-01-01 빅테크·반도체 & 4대 미래기술 데일리 브리핑",
+    "summary": "12/31(목) 미 증시는 연준 AI 지출 신중론과 유가·국채금리 부담 속에 NVDA($134.85, -1.33%)·AMD($466.37, -1.41%)·MU($677.83, -2.92%) 가 하락 마감했습니다. 싱가포르 검찰의 메가스피드 엔비디아 AI 칩 $161M(576대) 밀수 형사 기소 와 오늘(1/1) 미 수출통제 현대화법(S.6088) 및 삼성(시안)·SK(우시·다롄) 중국 팹 연간 허가 만료 후속 국면 이 맞물린 반면, TSMC의 2027년 $80B~$85B 사상 최대 설비투자 전망이...",
+    "tags": [
+      "NVDA",
+      "MU",
+      "TSLA",
+      "GOOGL",
+      "AMZN",
+      "MSFT"
+    ],
+    "html_path": "assets/briefings/frontier-tech/2027-01-01.html"
+  },
+  {
     "id": "market-report-2026-12-31",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
