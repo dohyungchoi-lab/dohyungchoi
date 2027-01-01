@@ -1,5 +1,25 @@
 window.DAILY_BRIEFINGS = [
   {
+    "id": "market-report-2027-01-01",
+    "stream": "market-report",
+    "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
+    "stream_label_en": "Global Tech & Superinvestor Pulse",
+    "stream_full_kr": "글로벌 테크 & 슈퍼인베스터 데일리 동향 리포트",
+    "stream_full_en": "Global Tech & Superinvestor Daily Trend Report",
+    "date": "2027-01-01",
+    "title": "글로벌 빅테크 & 슈퍼인베스터 데일리 마켓 리포트",
+    "summary": "대이란 군사타격 검토·유가 7% 급등에 미 증시 4연속 하락 폐장(10년물 5.21%, 2001년래 최고 연말 종가) · 오늘(1/1) S.6088 발효 · AAPL 2026 Mag7 1위 확정 이란 군사타격 검토·유가 7% 폭등 쇼크 — 10년물 5.21% 돌파(2001년래 최고 연말 종가) & 4연속 하락 폐장 : 12/31 뉴욕타임스(NYT) 등의 트럼프 행정부 대이란 군사타격 검토 보도와 호르무즈 해협 유조선 사건으로 브렌트유가 $90.33(+7.1%), WTI가 $80.87까지 급등했습니...",
+    "tags": [
+      "AAPL",
+      "NVDA",
+      "MU",
+      "GOOGL",
+      "PLTR",
+      "MSFT"
+    ],
+    "html_path": "assets/briefings/market-report/2027-01-01.html"
+  },
+  {
     "id": "market-report-2026-12-31",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
