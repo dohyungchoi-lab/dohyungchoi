@@ -20,6 +20,26 @@ window.DAILY_BRIEFINGS = [
     "html_path": "assets/briefings/market-report/2027-01-02.html"
   },
   {
+    "id": "buffett-alpha-2027-01-02",
+    "stream": "buffett-alpha",
+    "stream_label_kr": "S&P 500 버핏 알파 스캐너",
+    "stream_label_en": "S&P 500 Buffett Alpha Scanner",
+    "stream_full_kr": "S&P 500 워런 버핏 알파 & 신규 종목 발굴 스캐너",
+    "stream_full_en": "S&P 500 Warren Buffett Alpha & Stock Discovery Scanner",
+    "date": "2027-01-02",
+    "title": "[S&P 500 Buffett Alpha] 워런 버핏형 해자·자사주소각·수주폭발 종목 발굴 리포트",
+    "summary": "[Track 1 해자 카니발 × 포렌식: OTIS(서비스 이익 93.8% · ROIC 67.5%) · WSM(무차입 + IEEPA +260bps 착시) · CF(선수금 6배 · 일회성 $307M)] Otis(OTIS) ($68.74, -27.31%)는 Q3 10-Q 상 서비스 부문이 세그먼트 이익의 93.8%(OPM 24.2%, 현대화 +20%)를 방어 중이나 중국 신설(>-20%)로 조정을 받았습니다. Williams-Sonoma(WSM) ($169.42, -38.27%)는 무차입 현금 $991...",
+    "tags": [
+      "IT",
+      "FICO",
+      "BKNG",
+      "MU",
+      "AVGO",
+      "PLTR"
+    ],
+    "html_path": "assets/briefings/buffett-alpha/2027-01-02.html"
+  },
+  {
     "id": "market-report-2027-01-01",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
