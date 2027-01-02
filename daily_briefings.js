@@ -1,5 +1,25 @@
 window.DAILY_BRIEFINGS = [
   {
+    "id": "market-report-2027-01-02",
+    "stream": "market-report",
+    "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
+    "stream_label_en": "Global Tech & Superinvestor Pulse",
+    "stream_full_kr": "글로벌 테크 & 슈퍼인베스터 데일리 동향 리포트",
+    "stream_full_en": "Global Tech & Superinvestor Daily Trend Report",
+    "date": "2027-01-02",
+    "title": "글로벌 빅테크 & 슈퍼인베스터 데일리 마켓 리포트",
+    "summary": "1/1 미·이스라엘 'Operation True Alliance' 대이란 공습에 BTC $47,100대 급락($3억+ 청산) · S.6088 반도체 수출통제 & 정련구리 15% 관세 발효 · 금일 TSLA Q4 인도량 발표 대기 1/1 미·이스라엘 대이란 'Operation True Alliance' 전격 공습 — BTC $47,100대 급락 & $3억+ 레버리지 청산 : 증시 신정 휴장일인 1월 1일, 미국과 이스라엘이 테헤란·이스파한·마슈하드 등 이란 주요 거점을 미사일·드론으로 합동 타격(모...",
+    "tags": [
+      "TSLA",
+      "GOOGL",
+      "PLTR",
+      "AAPL",
+      "MSFT",
+      "NVDA"
+    ],
+    "html_path": "assets/briefings/market-report/2027-01-02.html"
+  },
+  {
     "id": "market-report-2027-01-01",
     "stream": "market-report",
     "stream_label_kr": "글로벌 테크 & 슈퍼인베스터 동향",
